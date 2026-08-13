@@ -1,0 +1,11 @@
+{
+  "id": "pytorch-serve",
+  "name": "PyTorch Serve",
+  "description": "Serve, optimize and scale PyTorch models in production — TorchServe with REST inference API, management API, and model store",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "ai",
+    "inference"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "grafana",
+  "name": "Grafana",
+  "description": "Open-source analytics and interactive visualization web application for infrastructure monitoring",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "monitoring",
+    "portainer"
+  ]
+}

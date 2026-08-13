@@ -1,0 +1,19 @@
+use_default_settings: true
+
+server:
+  bind_address: "0.0.0.0"
+  port: 8080
+  secret_key: "${SEARXNG_SECRET}"
+  default_theme: simple
+
+search:
+  formats: [json]
+
+ui:
+  default_theme: simple
+
+limiter:
+  enable: true
+  per_ip:
+    window: 60
+    burst: 30

@@ -1,0 +1,11 @@
+{
+  "id": "watchyourlan",
+  "name": "Watchyourlan",
+  "description": "Self-hosted Watchyourlan deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "yunohost"
+  ]
+}

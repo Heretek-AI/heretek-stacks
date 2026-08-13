@@ -1,0 +1,12 @@
+{
+  "id": "databend",
+  "name": "Databend",
+  "description": "Cloud-native data warehouse with instant elasticity and real-time query capabilities",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "database",
+    "analytics",
+    "sql"
+  ]
+}

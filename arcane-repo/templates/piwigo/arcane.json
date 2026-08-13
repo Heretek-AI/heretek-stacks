@@ -1,0 +1,11 @@
+{
+  "id": "piwigo",
+  "name": "Piwigo",
+  "description": "Self-hosted Piwigo deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

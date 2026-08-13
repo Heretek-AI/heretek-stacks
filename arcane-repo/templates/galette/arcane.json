@@ -1,0 +1,11 @@
+{
+  "id": "galette",
+  "name": "Galette",
+  "description": "Self-hosted Galette deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "yunohost"
+  ]
+}

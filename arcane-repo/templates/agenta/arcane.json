@@ -1,0 +1,12 @@
+{
+  "id": "agenta",
+  "name": "Agenta",
+  "description": "Self-hosted Agenta deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "ai",
+    "awesome-selfhosted"
+  ]
+}

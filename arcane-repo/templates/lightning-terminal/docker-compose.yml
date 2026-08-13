@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  lightning-terminal:
+    image: docker.io/lightninglabs/lightning-terminal:latest
+    container_name: lightning-terminal
+    hostname: lightning-terminal
+    ports:
+      - "${LIGHTNING_TERMINAL_PORT:-8080}:8080"
+    volumes:
+      - lightning-terminal_data:/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "--no-verbose", "--tries=1", "--spider", "http://localhost:8080/"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+
+volumes:
+  lightning-terminal_data:
+    name: lightning-terminal_data

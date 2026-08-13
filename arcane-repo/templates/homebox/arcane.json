@@ -1,0 +1,11 @@
+{
+  "id": "homebox",
+  "name": "Homebox",
+  "description": "Self-hosted Homebox deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

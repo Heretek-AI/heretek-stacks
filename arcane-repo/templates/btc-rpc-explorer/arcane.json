@@ -1,0 +1,11 @@
+{
+  "id": "btc-rpc-explorer",
+  "name": "Btc Rpc Explorer",
+  "description": "Self-hosted Btc Rpc Explorer deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "umbrel"
+  ]
+}

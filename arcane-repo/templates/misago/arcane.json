@@ -1,0 +1,11 @@
+{
+  "id": "misago",
+  "name": "Misago",
+  "description": "Self-hosted Misago deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "awesome-selfhosted"
+  ]
+}

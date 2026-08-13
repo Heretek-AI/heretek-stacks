@@ -1,0 +1,12 @@
+{
+  "id": "tinyfilemanager",
+  "name": "Tinyfilemanager",
+  "description": "Self-hosted Tinyfilemanager deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "storage",
+    "yunohost"
+  ]
+}

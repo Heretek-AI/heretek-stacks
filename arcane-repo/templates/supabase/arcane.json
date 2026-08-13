@@ -1,0 +1,13 @@
+{
+  "id": "supabase",
+  "name": "Supabase",
+  "description": "Open-source Firebase alternative — PostgreSQL database, auth, realtime subscriptions, storage, and edge functions",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "database",
+    "storage",
+    "api",
+    "multi-service"
+  ]
+}

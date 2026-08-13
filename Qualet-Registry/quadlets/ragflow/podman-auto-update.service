@@ -1,0 +1,18 @@
+# Podman Auto-Update Service
+# Systemd service for automatic container updates
+# Location: /etc/systemd/system/podman-auto-update.service (system-wide)
+# or: ~/.config/systemd/user/podman-auto-update.service (user)
+
+[Unit]
+Description=Podman Auto-Update Service
+Documentation=man:podman-auto-update(1)
+After=network.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/podman auto-update
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

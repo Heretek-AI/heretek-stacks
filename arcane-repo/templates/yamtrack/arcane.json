@@ -1,0 +1,11 @@
+{
+  "id": "yamtrack",
+  "name": "Yamtrack",
+  "description": "Self-hosted Yamtrack deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "umbrel"
+  ]
+}

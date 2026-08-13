@@ -1,0 +1,11 @@
+{
+  "id": "homechart",
+  "name": "Homechart",
+  "description": "Self-hosted Homechart deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

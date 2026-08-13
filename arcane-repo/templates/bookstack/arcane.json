@@ -1,0 +1,11 @@
+{
+  "id": "bookstack",
+  "name": "Bookstack",
+  "description": "Self-hosted Bookstack deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "yunohost"
+  ]
+}

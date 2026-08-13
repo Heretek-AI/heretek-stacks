@@ -1,0 +1,12 @@
+# RAGFlow Network
+# Podman Quadlet network definition for RAGFlow services
+# Location: ~/.config/containers/systemd/ragflow.network
+# or: /etc/containers/systemd/ragflow.network (system-wide)
+
+[Network]
+NetworkName=ragflow
+Driver=bridge
+DisableDNS=false
+
+[Label]
+Description=RAGFlow internal network for service communication

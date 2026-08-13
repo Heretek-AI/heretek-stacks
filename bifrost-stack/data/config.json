@@ -1,0 +1,57 @@
+{
+  "config_store": {
+    "enabled": true,
+    "type": "postgres",
+    "config": {
+      "host": "db",
+      "port": "5432",
+      "user": "llmproxy",
+      "password": "changeme",
+      "db_name": "bifrost_db",
+      "ssl_mode": "disable"
+    }
+  },
+  "logs_store": {
+    "enabled": true,
+    "type": "postgres",
+    "config": {
+      "host": "db",
+      "port": "5432",
+      "user": "llmproxy",
+      "password": "changeme",
+      "db_name": "bifrost_db",
+      "ssl_mode": "disable"
+    }
+  },
+  "vector_store": {
+    "enabled": true,
+    "type": "redis",
+    "config": {
+      "addr": "redis:6379",
+      "db": 0
+    }
+  },
+  "plugins": [
+    {
+      "enabled": true,
+      "name": "semantic_cache",
+      "config": {
+        "provider": "lemonade",
+        "embedding_model": "harrier-oss-v1-0.6b",
+        "dimension": 1024, 
+        
+        "ttl": "5m",
+        "threshold": 0.8,
+
+        "conversation_history_threshold": 3,
+        "exclude_system_prompt": false,
+
+        "cache_by_model": true,
+        "cache_by_provider": true,
+
+        "vector_store_namespace": "BifrostSemanticCachePlugin",
+        "default_cache_key": "lemonade"
+      }
+    }
+  ]
+}

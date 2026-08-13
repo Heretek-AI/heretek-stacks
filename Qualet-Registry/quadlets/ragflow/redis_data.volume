@@ -1,0 +1,9 @@
+# Redis Data Volume
+# Podman Quadlet volume definition for RAGFlow
+
+[Volume]
+VolumeName=redis_data
+Driver=local
+
+[Label]
+Description=Redis persistent data for RAGFlow

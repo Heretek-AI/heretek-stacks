@@ -1,0 +1,12 @@
+{
+  "id": "mindsdb",
+  "name": "MindsDB",
+  "description": "AI database that enables you to build, train, and deploy ML models using SQL",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "ai",
+    "database",
+    "sql"
+  ]
+}

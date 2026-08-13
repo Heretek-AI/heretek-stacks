@@ -1,0 +1,11 @@
+{
+  "id": "test-app",
+  "name": "Test Application",
+  "description": "Test template for verifying the Arcane build-registry script",
+  "version": "1.0.0",
+  "author": "Test Author",
+  "tags": [
+    "reference",
+    "tools"
+  ]
+}

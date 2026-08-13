@@ -1,0 +1,12 @@
+{
+  "id": "prometheus",
+  "name": "Prometheus",
+  "description": "Open-source systems monitoring and alerting toolkit with a dimensional data model",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "monitoring",
+    "yunohost"
+  ]
+}

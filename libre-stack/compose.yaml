@@ -1,0 +1,234 @@
+# Libre Stack — single compose for LibreChat, Firecrawl, SearXNG, Camofox.
+# See docs/superpowers/specs/2026-06-27-libre-stack-design.md.
+
+name: libre-stack
+
+networks:
+  libre-stack:
+    driver: bridge
+
+volumes:
+  mongo-data:
+  meili-data:
+  firecrawl-postgres-data:
+  firecrawl-redis-data:
+  firecrawl-playwright-data:
+  camofox-data:
+  librechat-uploads:
+  searxng-core-data:
+  searxng-valkey-data:
+
+services:
+  # ── LibreChat + supports ────────────────────────────────────────
+  mongo:
+    image: mongo:8.0.20
+    container_name: librechat-mongo
+    networks: [libre-stack]
+    volumes:
+      - mongo-data:/data/db
+    restart: unless-stopped
+
+  meilisearch:
+    image: getmeili/meilisearch:v1.35.1
+    container_name: librechat-meilisearch
+    environment:
+      - MEILI_HOST=http://meilisearch:7700
+      - MEILI_NO_ANALYTICS=${MEILI_NO_ANALYTICS}
+      - MEILI_MASTER_KEY=${MEILI_MASTER_KEY}
+      - MEILI_ENV=production
+    networks: [libre-stack]
+    volumes:
+      - meili-data:/meili_data
+    # Bind 7700 to host loopback only so bin/backup.sh can hit /snapshots.
+    # Not externally exposed — LibreChat reaches meili over the libre-stack network.
+    ports:
+      - "127.0.0.1:7700:7700"
+    restart: unless-stopped
+
+  librechat:
+    image: librechat/librechat:latest
+    container_name: librechat
+    depends_on:
+      - mongo
+      - meilisearch
+    networks: [libre-stack]
+    ports:
+      - "3080:3080"
+    environment:
+      - HOST=0.0.0.0
+      - NODE_ENV=production
+      - MONGO_URI=${MONGO_URI}
+      - MEILI_HOST=http://meilisearch:7700
+      - MEILI_NO_ANALYTICS=${MEILI_NO_ANALYTICS}
+      - CREDS_KEY=${CREDS_KEY}
+      - CREDS_IV=${CREDS_IV}
+      - JWT_SECRET=${JWT_SECRET}
+      - JWT_REFRESH_SECRET=${JWT_REFRESH_SECRET}
+      - DOMAIN=${DOMAIN}
+      - DOMAIN_CLIENT=${DOMAIN_CLIENT}
+      - ALLOW_EMAIL_LOGIN=true
+      - ALLOW_REGISTRATION=false
+      - ADMIN_EMAIL=${ADMIN_EMAIL}
+      - ADMIN_USERNAME=${ADMIN_USERNAME}
+      - ADMIN_PASSWORD=${ADMIN_PASSWORD}
+    volumes:
+      - ./librechat.yaml:/app/librechat.yaml:ro
+      - librechat-uploads:/app/uploads
+      - ./logs/librechat:/app/api/logs
+    healthcheck:
+      test: ["CMD-SHELL", "wget --spider --quiet http://localhost:3080/ || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 10
+      start_period: 90s
+    restart: unless-stopped
+
+  admin-panel:
+    image: registry.librechat.ai/clickhouse/librechat-admin-panel:latest
+    container_name: librechat-admin-panel
+    depends_on:
+      - librechat
+    networks: [libre-stack]
+    ports:
+      - "3090:3000"
+    environment:
+      - PORT=3000
+      # Required — admin-panel refuses to start without it.
+      # Auto-filled by bin/bootstrap.sh via openssl rand.
+      - SESSION_SECRET=${ADMIN_PANEL_SESSION_SECRET}
+      - API_SERVER_URL=http://librechat:3080
+      - VITE_API_BASE_URL=${DOMAIN_CLIENT}
+      - SESSION_COOKIE_SECURE=${ADMIN_PANEL_SESSION_COOKIE_SECURE:-false}
+    restart: unless-stopped
+
+  # ── Firecrawl ──────────────────────────────────────────────────
+  firecrawl-redis:
+    image: redis:7-alpine
+    container_name: firecrawl-redis
+    networks: [libre-stack]
+    volumes:
+      - firecrawl-redis-data:/data
+    restart: unless-stopped
+
+  firecrawl-postgres:
+    image: ghcr.io/firecrawl/nuq-postgres:latest
+    container_name: firecrawl-postgres
+    environment:
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=firecrawl_password
+      - POSTGRES_DB=postgres
+    networks: [libre-stack]
+    volumes:
+      - firecrawl-postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+
+  firecrawl-rabbitmq:
+    image: rabbitmq:3-management
+    container_name: firecrawl-rabbitmq
+    networks: [libre-stack]
+    healthcheck:
+      test: ["CMD", "rabbitmq-diagnostics", "-q", "check_running"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+    restart: unless-stopped
+
+  firecrawl-playwright:
+    image: ghcr.io/firecrawl/playwright-service:latest
+    container_name: firecrawl-playwright
+    networks: [libre-stack]
+    volumes:
+      - firecrawl-playwright-data:/ms-playwright
+    restart: unless-stopped
+
+  firecrawl-api:
+    image: ghcr.io/firecrawl/firecrawl:latest
+    container_name: firecrawl-api
+    depends_on:
+      firecrawl-redis:
+        condition: service_started
+      firecrawl-postgres:
+        condition: service_healthy
+      firecrawl-rabbitmq:
+        condition: service_healthy
+      firecrawl-playwright:
+        condition: service_started
+    networks: [libre-stack]
+    ports:
+      - "3002:3002"
+    environment:
+      - USE_DB_AUTHENTICATION=${USE_DB_AUTHENTICATION}
+      - FIRECRAWL_API_KEY=${FIRECRAWL_API_KEY}
+      - REDIS_URL=redis://firecrawl-redis:6379
+      - REDIS_RATE_LIMIT_URL=redis://firecrawl-redis:6379
+      - PLAYWRIGHT_MICROSERVICE_URL=http://firecrawl-playwright:3000/scrape
+      - POSTGRES_HOST=firecrawl-postgres
+      - POSTGRES_PORT=5432
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=firecrawl_password
+      - POSTGRES_DB=postgres
+      - NUM_WORKERS_PER_QUEUE=2
+      - HOST=0.0.0.0
+      - PORT=3002
+      - EXTRACT_WORKER_PORT=3004
+      - WORKER_PORT=3005
+      - NUQ_RABBITMQ_URL=amqp://firecrawl-rabbitmq:5672
+      - HARNESS_STARTUP_TIMEOUT_MS=60000
+      - ENV=local
+    command: ["node", "dist/src/harness.js", "--start-docker"]
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:3002/"]
+      interval: 30s
+      timeout: 10s
+      retries: 10
+      start_period: 180s
+    restart: unless-stopped
+
+  # ── SearXNG ────────────────────────────────────────────────────
+  searxng:
+    image: docker.io/searxng/searxng:${SEARXNG_VERSION:-latest}
+    container_name: searxng
+    networks: [libre-stack]
+    # SearXNG validates upstream engines at init time (wikidata, radio-browser, etc.)
+    # which requires external DNS. Pin to public resolvers — Docker's embedded DNS
+    # sometimes doesn't reach external nameservers depending on host config.
+    dns:
+      - 1.1.1.1
+      - 8.8.8.8
+    ports:
+      - "127.0.0.1:8080:8080"
+    volumes:
+      - ./searxng/:/etc/searxng/:Z
+      - searxng-core-data:/var/cache/searxng/
+    depends_on:
+      - valkey
+    restart: unless-stopped
+
+  valkey:
+    image: docker.io/valkey/valkey:9-alpine
+    container_name: searxng-valkey
+    command: valkey-server --save 30 1 --loglevel warning
+    networks: [libre-stack]
+    volumes:
+      - searxng-valkey-data:/data/
+    restart: unless-stopped
+
+  camofox-browser:
+    image: ghcr.io/redf0x1/camofox-browser:latest
+    container_name: camofox-browser
+    networks: [libre-stack]
+    environment:
+      - CAMOFOX_HOST=0.0.0.0
+      - CAMOFOX_PORT=9377
+      - PORT=9377
+      - CAMOFOX_AUTH_MODE=auto
+      - CAMOFOX_API_KEY=${CAMOFOX_API_KEY}
+    volumes:
+      - camofox-data:/data
+    restart: unless-stopped

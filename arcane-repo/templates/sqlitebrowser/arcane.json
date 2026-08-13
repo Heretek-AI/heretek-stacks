@@ -1,0 +1,11 @@
+{
+  "id": "sqlitebrowser",
+  "name": "Sqlitebrowser",
+  "description": "Self-hosted Sqlitebrowser deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "umbrel"
+  ]
+}

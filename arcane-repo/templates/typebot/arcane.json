@@ -1,0 +1,11 @@
+{
+  "id": "typebot",
+  "name": "Typebot",
+  "description": "Self-hosted Typebot deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "awesome-selfhosted"
+  ]
+}

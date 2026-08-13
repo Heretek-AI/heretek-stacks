@@ -1,0 +1,11 @@
+{
+  "id": "heyform",
+  "name": "Heyform",
+  "description": "Self-hosted Heyform deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "awesome-selfhosted"
+  ]
+}

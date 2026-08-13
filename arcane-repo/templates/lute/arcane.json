@@ -1,0 +1,11 @@
+{
+  "id": "lute",
+  "name": "Lute",
+  "description": "Self-hosted Lute deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "yunohost"
+  ]
+}

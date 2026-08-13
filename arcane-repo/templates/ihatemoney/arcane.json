@@ -1,0 +1,11 @@
+{
+  "id": "ihatemoney",
+  "name": "Ihatemoney",
+  "description": "Self-hosted Ihatemoney deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "yunohost"
+  ]
+}

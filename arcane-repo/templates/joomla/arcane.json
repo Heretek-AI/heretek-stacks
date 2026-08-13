@@ -1,0 +1,12 @@
+{
+  "id": "joomla",
+  "name": "Joomla",
+  "description": "Award-winning open-source content management system for building websites",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "ai",
+    "portainer"
+  ]
+}

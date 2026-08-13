@@ -1,0 +1,11 @@
+{
+  "id": "readeck",
+  "name": "Readeck",
+  "description": "Self-hosted Readeck deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "yunohost"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "weblate",
+  "name": "Weblate",
+  "description": "Self-hosted Weblate deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "yunohost"
+  ]
+}

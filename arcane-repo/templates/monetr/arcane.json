@@ -1,0 +1,11 @@
+{
+  "id": "monetr",
+  "name": "Monetr",
+  "description": "Self-hosted Monetr deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "umbrel"
+  ]
+}

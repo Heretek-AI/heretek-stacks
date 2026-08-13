@@ -1,0 +1,11 @@
+{
+  "id": "virtualtabletop",
+  "name": "Virtualtabletop",
+  "description": "Self-hosted Virtualtabletop deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "yunohost"
+  ]
+}

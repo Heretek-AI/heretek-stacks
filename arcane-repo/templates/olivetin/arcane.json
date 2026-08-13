@@ -1,0 +1,11 @@
+{
+  "id": "olivetin",
+  "name": "Olivetin",
+  "description": "Self-hosted Olivetin deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "yunohost"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "firefox",
+  "name": "Firefox",
+  "description": "Self-hosted Firefox deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

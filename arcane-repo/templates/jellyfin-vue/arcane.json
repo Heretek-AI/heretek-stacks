@@ -1,0 +1,11 @@
+{
+  "id": "jellyfin-vue",
+  "name": "Jellyfin Vue",
+  "description": "Self-hosted Jellyfin Vue deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "yunohost"
+  ]
+}

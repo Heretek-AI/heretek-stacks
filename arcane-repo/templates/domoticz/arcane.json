@@ -1,0 +1,11 @@
+{
+  "id": "domoticz",
+  "name": "Domoticz",
+  "description": "Self-hosted Domoticz deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

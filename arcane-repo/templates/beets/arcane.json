@@ -1,0 +1,11 @@
+{
+  "id": "beets",
+  "name": "Beets",
+  "description": "Self-hosted Beets deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

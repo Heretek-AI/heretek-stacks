@@ -1,0 +1,11 @@
+{
+  "id": "perplexica",
+  "name": "Perplexica",
+  "description": "Self-hosted Perplexica deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "umbrel"
+  ]
+}

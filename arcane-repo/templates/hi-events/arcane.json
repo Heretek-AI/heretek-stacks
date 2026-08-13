@@ -1,0 +1,11 @@
+{
+  "id": "hi-events",
+  "name": "Hi.Events",
+  "description": "Self-hosted Hi.Events deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "awesome-selfhosted"
+  ]
+}

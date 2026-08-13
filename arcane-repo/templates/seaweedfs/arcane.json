@@ -1,0 +1,11 @@
+{
+  "id": "seaweedfs",
+  "name": "Seaweedfs",
+  "description": "Self-hosted Seaweedfs deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "yunohost"
+  ]
+}

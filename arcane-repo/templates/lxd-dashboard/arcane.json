@@ -1,0 +1,12 @@
+{
+  "id": "lxd-dashboard",
+  "name": "Lxd Dashboard",
+  "description": "Self-hosted Lxd Dashboard deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "monitoring",
+    "yunohost"
+  ]
+}

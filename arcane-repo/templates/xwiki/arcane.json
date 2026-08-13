@@ -1,0 +1,12 @@
+{
+  "id": "xwiki",
+  "name": "Xwiki",
+  "description": "Advanced open-source enterprise wiki and collaboration platform",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "cms",
+    "portainer"
+  ]
+}

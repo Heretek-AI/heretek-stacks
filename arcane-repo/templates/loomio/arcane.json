@@ -1,0 +1,11 @@
+{
+  "id": "loomio",
+  "name": "Loomio",
+  "description": "Self-hosted Loomio deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "awesome-selfhosted"
+  ]
+}

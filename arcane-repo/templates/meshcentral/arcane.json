@@ -1,0 +1,11 @@
+{
+  "id": "meshcentral",
+  "name": "Meshcentral",
+  "description": "Self-hosted Meshcentral deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

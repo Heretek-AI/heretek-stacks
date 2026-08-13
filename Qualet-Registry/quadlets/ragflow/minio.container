@@ -1,0 +1,56 @@
+# MinIO Container for RAGFlow
+# Podman Quadlet definition with auto-update
+# Location: ~/.config/containers/systemd/minio.container
+# or: /etc/containers/systemd/minio.container (system-wide)
+
+[Unit]
+Description=MinIO Object Storage for RAGFlow
+Documentation=https://min.io/docs/minio/linux/operations/install-deploy-manage/deploy-minio-single-node-single-drive.html
+After=network.target
+Wants=network-online.target
+
+[Container]
+Image=quay.io/minio/minio:RELEASE.2025-06-13T11-33-47Z
+ContainerName=ragflow-minio
+
+# Network
+Network=ragflow.network
+HostName=minio
+
+# Ports - API and Console
+PublishPort=9000:9000
+PublishPort=9001:9001
+
+# Environment Variables
+Environment=MINIO_ROOT_USER=rag_flow
+Environment=MINIO_ROOT_PASSWORD=infini_rag_flow
+
+# Volumes
+Volume=minio_data.volume:/data
+
+# Command - Start MinIO server with console
+Command=server
+Exec=--console-address
+Exec=:9001
+Exec=/data
+
+# Health Check
+HealthCmd=curl -f http://localhost:9000/minio/health/live
+HealthInterval=10s
+HealthTimeout=10s
+HealthRetries=120
+HealthStartPeriod=30s
+
+# Auto-Update Configuration
+AutoUpdate=registry
+PullPolicy=always
+
+# Restart Policy
+Restart=unless-stopped
+
+[Service]
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

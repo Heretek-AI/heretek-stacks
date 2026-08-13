@@ -1,0 +1,11 @@
+{
+  "id": "terraforming-mars",
+  "name": "Terraforming Mars",
+  "description": "Self-hosted Terraforming Mars deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "yunohost"
+  ]
+}

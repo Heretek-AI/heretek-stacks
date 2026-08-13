@@ -1,0 +1,9 @@
+# Elasticsearch Data Volume
+# Podman Quadlet volume definition for RAGFlow
+
+[Volume]
+VolumeName=esdata01
+Driver=local
+
+[Label]
+Description=Elasticsearch persistent data for RAGFlow

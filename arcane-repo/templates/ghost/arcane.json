@@ -1,0 +1,11 @@
+{
+  "id": "ghost",
+  "name": "Ghost",
+  "description": "Modern publishing platform for newsletters, blogs, and membership sites",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "umbrel"
+  ]
+}

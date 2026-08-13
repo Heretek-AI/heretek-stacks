@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  filebrowser:
+    image: docker.io/filebrowser/filebrowser:latest
+    container_name: filebrowser
+    hostname: filebrowser
+    ports:
+      - "${FILEBROWSER_PORT:-8080}:8080"
+    volumes:
+      - filebrowser_data:/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "--no-verbose", "--tries=1", "--spider", "http://localhost:8080/"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+
+volumes:
+  filebrowser_data:
+    name: filebrowser_data

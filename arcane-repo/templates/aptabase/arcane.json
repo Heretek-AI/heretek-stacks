@@ -1,0 +1,11 @@
+{
+  "id": "aptabase",
+  "name": "Aptabase",
+  "description": "Self-hosted, privacy-friendly analytics platform for mobile and desktop applications with a simple SDK integration.",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "awesome-selfhosted"
+  ]
+}

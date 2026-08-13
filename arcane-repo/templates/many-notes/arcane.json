@@ -1,0 +1,11 @@
+{
+  "id": "many-notes",
+  "name": "Many Notes",
+  "description": "Self-hosted Many Notes deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "awesome-selfhosted"
+  ]
+}

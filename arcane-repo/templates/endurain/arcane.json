@@ -1,0 +1,12 @@
+{
+  "id": "endurain",
+  "name": "Endurain",
+  "description": "Self-hosted Endurain deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "ai",
+    "awesome-selfhosted"
+  ]
+}

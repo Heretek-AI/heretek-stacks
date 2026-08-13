@@ -1,0 +1,12 @@
+{
+  "id": "wondercms",
+  "name": "Wondercms",
+  "description": "Self-hosted Wondercms deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "cms",
+    "yunohost"
+  ]
+}

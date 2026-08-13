@@ -1,0 +1,10 @@
+{
+  "id": "rustscan",
+  "name": "RustScan",
+  "description": "The Modern Port Scanner — scans all 65,535 ports in ~3 seconds with built-in Nmap integration for service fingerprinting. Written in Rust for speed.",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "security"
+  ]
+}

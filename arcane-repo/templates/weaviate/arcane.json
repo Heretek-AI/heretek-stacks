@@ -1,0 +1,11 @@
+{
+  "id": "weaviate",
+  "name": "Weaviate",
+  "description": "Open-source vector database for AI-powered semantic search applications",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "ai",
+    "search"
+  ]
+}

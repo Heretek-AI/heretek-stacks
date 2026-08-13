@@ -1,0 +1,11 @@
+{
+  "id": "wordpress",
+  "name": "Wordpress",
+  "description": "World's most popular content management system — powers 40%+ of the web",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "umbrel"
+  ]
+}

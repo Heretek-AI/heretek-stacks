@@ -1,0 +1,11 @@
+{
+  "id": "twenty",
+  "name": "Twenty",
+  "description": "Self-hosted Twenty deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "awesome-selfhosted"
+  ]
+}

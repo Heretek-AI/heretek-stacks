@@ -1,0 +1,17 @@
+{
+  "id": "clawith",
+  "name": "Clawith",
+  "description": "Enterprise AI digital employee platform — multi-service workflow builder with visual canvas, agent orchestration, and OKR management",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "upstream": "https://github.com/dataelement/Clawith",
+  "image": "ghcr.io/heretek-ai/arcane-repo/clawith:latest",
+  "tags": [
+    "ai",
+    "workflow",
+    "orchestration",
+    "agents",
+    "low-code",
+    "multi-service"
+  ]
+}

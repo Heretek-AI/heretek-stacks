@@ -1,0 +1,11 @@
+{
+  "id": "toshi-moto",
+  "name": "Toshi Moto",
+  "description": "Self-hosted Toshi Moto deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "umbrel"
+  ]
+}

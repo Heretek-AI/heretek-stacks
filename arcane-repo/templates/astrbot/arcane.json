@@ -1,0 +1,11 @@
+{
+  "id": "astrbot",
+  "name": "AstrBot",
+  "description": "All-in-one AI agent assistant with multi-platform IM integration, LLM backend support, and extensible plugin system",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "ai",
+    "llm"
+  ]
+}

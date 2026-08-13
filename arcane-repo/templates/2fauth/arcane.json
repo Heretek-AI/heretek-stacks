@@ -1,0 +1,11 @@
+{
+  "id": "2fauth",
+  "name": "2Fauth",
+  "description": "2Fauth — self-hosted via Docker Compose",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "yunohost"
+  ]
+}

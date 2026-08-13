@@ -1,0 +1,11 @@
+{
+  "id": "oscam",
+  "name": "Oscam",
+  "description": "Self-hosted Oscam deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

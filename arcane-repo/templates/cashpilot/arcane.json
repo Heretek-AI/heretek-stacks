@@ -1,0 +1,11 @@
+{
+  "id": "cashpilot",
+  "name": "Cashpilot",
+  "description": "Self-hosted Cashpilot deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

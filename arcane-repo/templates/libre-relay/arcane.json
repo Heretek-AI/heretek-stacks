@@ -1,0 +1,11 @@
+{
+  "id": "libre-relay",
+  "name": "Libre Relay",
+  "description": "Self-hosted Libre Relay deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "umbrel"
+  ]
+}

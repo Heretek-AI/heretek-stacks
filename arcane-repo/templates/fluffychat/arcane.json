@@ -1,0 +1,12 @@
+{
+  "id": "fluffychat",
+  "name": "Fluffychat",
+  "description": "Self-hosted Fluffychat deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "communication",
+    "yunohost"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "sftpgo",
+  "name": "SFTPGo",
+  "description": "Fully featured SFTP server with web admin UI",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "storage",
+    "tools",
+    "security"
+  ]
+}

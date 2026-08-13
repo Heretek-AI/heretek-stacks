@@ -1,0 +1,63 @@
+# Elasticsearch Container for RAGFlow
+# Podman Quadlet definition with auto-update
+# Location: ~/.config/containers/systemd/elasticsearch.container
+# or: /etc/containers/systemd/elasticsearch.container (system-wide)
+
+[Unit]
+Description=Elasticsearch for RAGFlow
+Documentation=https://www.elastic.co/guide/en/elasticsearch/reference/current/docker.html
+After=network.target
+Wants=network-online.target
+
+[Container]
+Image=docker.io/library/elasticsearch:8.11.3
+ContainerName=ragflow-elasticsearch
+
+# Network
+Network=ragflow.network
+HostName=es01
+
+# Ports - expose to host for external access
+PublishPort=1200:9200
+
+# Environment Variables
+Environment=node.name=es01
+Environment=ELASTIC_PASSWORD=infini_rag_flow
+Environment=bootstrap.memory_lock=false
+Environment=discovery.type=single-node
+Environment=xpack.security.enabled=true
+Environment=xpack.security.http.ssl.enabled=false
+Environment=xpack.security.transport.ssl.enabled=false
+Environment=cluster.routing.allocation.disk.watermark.low=5gb
+Environment=cluster.routing.allocation.disk.watermark.high=3gb
+Environment=cluster.routing.allocation.disk.watermark.flood_stage=2gb
+
+# Volumes
+Volume=esdata01.volume:/usr/share/elasticsearch/data
+
+# Resource Limits
+MemoryLimit=8G
+
+# Ulimits for Elasticsearch
+NoNewPrivileges=true
+
+# Health Check
+HealthCmd=curl -f http://localhost:9200 || exit 1
+HealthInterval=10s
+HealthTimeout=10s
+HealthRetries=120
+HealthStartPeriod=60s
+
+# Auto-Update Configuration
+AutoUpdate=registry
+PullPolicy=always
+
+# Restart Policy
+Restart=unless-stopped
+
+[Service]
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,11 @@
+{
+  "id": "anchor",
+  "name": "Anchor",
+  "description": "Self-hosted Anchor deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

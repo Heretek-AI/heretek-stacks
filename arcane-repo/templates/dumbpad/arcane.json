@@ -1,0 +1,11 @@
+{
+  "id": "dumbpad",
+  "name": "Dumbpad",
+  "description": "Self-hosted Dumbpad deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "umbrel"
+  ]
+}

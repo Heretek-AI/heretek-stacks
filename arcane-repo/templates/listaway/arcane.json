@@ -1,0 +1,11 @@
+{
+  "id": "listaway",
+  "name": "Listaway",
+  "description": "Self-hosted Listaway deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "awesome-selfhosted"
+  ]
+}

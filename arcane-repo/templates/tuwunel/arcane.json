@@ -1,0 +1,11 @@
+{
+  "id": "tuwunel",
+  "name": "Tuwunel",
+  "description": "Self-hosted Tuwunel deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "yunohost"
+  ]
+}

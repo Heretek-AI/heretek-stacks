@@ -1,0 +1,11 @@
+{
+  "id": "photoshow",
+  "name": "Photoshow",
+  "description": "Self-hosted Photoshow deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

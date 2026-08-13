@@ -1,0 +1,11 @@
+{
+  "id": "lazylibrarian",
+  "name": "Lazylibrarian",
+  "description": "Self-hosted Lazylibrarian deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

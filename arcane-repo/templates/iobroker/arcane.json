@@ -1,0 +1,11 @@
+{
+  "id": "iobroker",
+  "name": "Iobroker",
+  "description": "Self-hosted Iobroker deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

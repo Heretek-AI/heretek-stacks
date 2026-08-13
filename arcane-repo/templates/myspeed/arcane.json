@@ -1,0 +1,11 @@
+{
+  "id": "myspeed",
+  "name": "Myspeed",
+  "description": "Self-hosted Myspeed deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "umbrel"
+  ]
+}

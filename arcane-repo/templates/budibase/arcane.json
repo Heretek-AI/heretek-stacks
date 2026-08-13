@@ -1,0 +1,11 @@
+{
+  "id": "budibase",
+  "name": "Budibase",
+  "description": "Self-hosted Budibase deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

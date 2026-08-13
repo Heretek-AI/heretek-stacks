@@ -1,0 +1,11 @@
+{
+  "id": "docker-flare",
+  "name": "Docker Flare",
+  "description": "Non-serviceable: Docker Flare has no published Docker image and no upstream Dockerfile. This placeholder serves as a reference to the original project.",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "non-serviceable",
+    "reference"
+  ]
+}

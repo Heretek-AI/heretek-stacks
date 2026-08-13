@@ -1,0 +1,11 @@
+{
+  "id": "teamspeak",
+  "name": "Teamspeak",
+  "description": "Voice communication platform for gamers and communities",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "umbrel"
+  ]
+}

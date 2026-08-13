@@ -1,0 +1,11 @@
+{
+  "id": "azuracast",
+  "name": "Azuracast",
+  "description": "Self-hosted web radio management suite with live broadcasting, media library management, and listener analytics.",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "awesome-selfhosted"
+  ]
+}

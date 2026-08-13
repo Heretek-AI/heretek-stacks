@@ -1,0 +1,11 @@
+{
+  "id": "nostr-relay",
+  "name": "Nostr Relay",
+  "description": "Self-hosted Nostr Relay deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "umbrel"
+  ]
+}

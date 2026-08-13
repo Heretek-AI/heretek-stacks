@@ -1,0 +1,11 @@
+{
+  "id": "mealie",
+  "name": "Mealie",
+  "description": "Self-hosted Mealie deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

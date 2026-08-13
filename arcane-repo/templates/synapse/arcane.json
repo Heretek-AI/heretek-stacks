@@ -1,0 +1,11 @@
+{
+  "id": "synapse",
+  "name": "Synapse",
+  "description": "Self-hosted Synapse deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "umbrel"
+  ]
+}

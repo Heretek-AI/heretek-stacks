@@ -1,0 +1,11 @@
+{
+  "id": "caddy",
+  "name": "Caddy",
+  "description": "Modern, automatic-HTTPS web server with a focus on simplicity and security",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

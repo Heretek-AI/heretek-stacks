@@ -1,0 +1,9 @@
+# MinIO Data Volume
+# Podman Quadlet volume definition for RAGFlow
+
+[Volume]
+VolumeName=minio_data
+Driver=local
+
+[Label]
+Description=MinIO persistent data for RAGFlow

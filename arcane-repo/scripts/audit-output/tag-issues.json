@@ -1,0 +1,923 @@
+{
+  "meta": {
+    "auditedAt": "2026-05-08T01:45:46.021Z",
+    "totalTemplates": 842,
+    "processed": 804,
+    "skipped": 38
+  },
+  "data": [
+    {
+      "templateId": "agent-zero",
+      "name": "Agent Zero",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "agenta",
+      "name": "Agenta",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "aider",
+      "name": "Aider",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "aionui",
+      "name": "AionUi",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "airtrail",
+      "name": "Airtrail",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "astrbot",
+      "name": "AstrBot",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "autogpt",
+      "name": "AutoGPT",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "baikal",
+      "name": "Baikal",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "bisheng",
+      "name": "Bishêng",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "cc-gateway",
+      "name": "CC Gateway",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "clawith",
+      "name": "Clawith",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "cog",
+      "name": "Cog",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "crewai",
+      "name": "CrewAI",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "dailytxt",
+      "name": "Dailytxt",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "deepwiki",
+      "name": "DeepWiki",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "dify",
+      "name": "Dify",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "docker-mailserver",
+      "name": "Docker Mailserver",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "docsgpt",
+      "name": "DocsGPT",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "domain-locker",
+      "name": "Domain Locker",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "elizaos",
+      "name": "ElizaOS",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "endurain",
+      "name": "Endurain",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "faircamp",
+      "name": "Faircamp",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "firecrawl",
+      "name": "Firecrawl",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "flowiseai",
+      "name": "Flowiseai",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "formicaio",
+      "name": "Formicaio",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "harbor-llm",
+      "name": "Harbor LLM",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "haystack",
+      "name": "Haystack",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "hermes-agent",
+      "name": "Hermes Agent",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "hermesagent",
+      "name": "Hermes-Agent",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "holesail-switchboard",
+      "name": "Holesail Switchboard",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "insforge",
+      "name": "InsForge",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "joomla",
+      "name": "Joomla",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "kag",
+      "name": "KAG",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "khoj",
+      "name": "Khoj",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "kimai",
+      "name": "Kimai",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "kimai2",
+      "name": "Kimai2",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "langflow",
+      "name": "LangFlow",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "litellm",
+      "name": "LiteLLM",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "llamaindex",
+      "name": "LlamaIndex",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "llm-app-pathway",
+      "name": "Pathway LLM App",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "lobehub",
+      "name": "LobeHub",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "localai",
+      "name": "LocalAI",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "mailarchiver",
+      "name": "Mailarchiver",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "mainsail",
+      "name": "Mainsail",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "memvid",
+      "name": "Memvid",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "microsandbox",
+      "name": "Microsandbox",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "milvus",
+      "name": "Milvus",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "mindsdb",
+      "name": "MindsDB",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "mlflow",
+      "name": "MLflow",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "musicbrainz",
+      "name": "Musicbrainz",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "nanobot",
+      "name": "NanoBot",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "ollama",
+      "name": "Ollama",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "om1",
+      "name": "OM1",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "onyx",
+      "name": "Onyx",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "openfang",
+      "name": "OpenFang",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "openspiel",
+      "name": "OpenSpiel",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "openwebui",
+      "name": "Open WebUI",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "pairdrop",
+      "name": "Pairdrop",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "pentagi",
+      "name": "PentaGI",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "photoprism",
+      "name": "PhotoPrism",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "plainpad",
+      "name": "Plainpad",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "plexe",
+      "name": "Plexe",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "promptfoo",
+      "name": "Promptfoo",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "pulse",
+      "name": "Pulse",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "quivr",
+      "name": "Quivr",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "rd-agent",
+      "name": "RD-Agent",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "redink",
+      "name": "RedInk",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "rowboat",
+      "name": "Rowboat",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "sillytavern",
+      "name": "SillyTavern",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "solacemesh",
+      "name": "Solace Agent Mesh",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "streamer-sales",
+      "name": "Streamer Sales",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "suna",
+      "name": "Suna",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "swe-agent",
+      "name": "SWE-agent",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "tailscale",
+      "name": "Tailscale",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "tensorzero",
+      "name": "TensorZero",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "text-generation-inference",
+      "name": "Text Generation Inference",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "tradingagents",
+      "name": "TradingAgents",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "trendradar",
+      "name": "TrendRadar",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "vane",
+      "name": "Vane",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "weaviate",
+      "name": "Weaviate",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "weknora",
+      "name": "WeKnora (Tencent AI Assistant)",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "xiaomusic",
+      "name": "Xiaomusic",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    },
+    {
+      "templateId": "yuxi",
+      "name": "Yuxi",
+      "issues": [
+        {
+          "category": "short-tag",
+          "severity": "low",
+          "message": "Tag \"ai\" is very short"
+        }
+      ]
+    }
+  ]
+}

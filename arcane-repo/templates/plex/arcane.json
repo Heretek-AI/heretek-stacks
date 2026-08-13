@@ -1,0 +1,11 @@
+{
+  "id": "plex",
+  "name": "Plex",
+  "description": "Self-hosted Plex deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

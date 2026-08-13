@@ -1,0 +1,11 @@
+{
+  "id": "pgadmin",
+  "name": "Pgadmin",
+  "description": "Self-hosted Pgadmin deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

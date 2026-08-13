@@ -1,0 +1,11 @@
+{
+  "id": "hedgedoc",
+  "name": "Hedgedoc",
+  "description": "Self-hosted Hedgedoc deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "yunohost"
+  ]
+}

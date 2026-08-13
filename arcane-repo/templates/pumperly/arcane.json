@@ -1,0 +1,11 @@
+{
+  "id": "pumperly",
+  "name": "Pumperly",
+  "description": "Self-hosted Pumperly deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "backrest",
+  "name": "Backrest",
+  "description": "Self-hosted Backrest deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "yunohost"
+  ]
+}

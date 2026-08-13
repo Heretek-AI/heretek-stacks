@@ -1,0 +1,11 @@
+{
+  "id": "ghostfolio",
+  "name": "Ghostfolio",
+  "description": "Self-hosted Ghostfolio deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

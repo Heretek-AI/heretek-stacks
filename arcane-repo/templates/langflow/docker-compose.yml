@@ -1,0 +1,13 @@
+version: "3.8"
+
+services:
+  langflow:
+    image: langflowai/langflow:latest
+    container_name: langflow
+    hostname: langflow
+    ports:
+      - "${LANGFLOW_PORT:-7860}:7860"
+    restart: unless-stopped
+    environment:
+      - LANGFLOW_PORT=${LANGFLOW_PORT:-7860}
+

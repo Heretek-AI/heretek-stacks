@@ -1,0 +1,11 @@
+{
+  "id": "aionui",
+  "name": "AionUi",
+  "description": "AI-native UI framework — build full-stack AI interfaces with a server-driven rendering approach for React and TypeScript applications",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "ai",
+    "framework"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "codex",
+  "name": "Codex",
+  "description": "Self-hosted Codex deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

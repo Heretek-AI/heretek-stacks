@@ -1,0 +1,11 @@
+{
+  "id": "minio",
+  "name": "Minio",
+  "description": "High-performance, S3-compatible object storage for AI and data workloads",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

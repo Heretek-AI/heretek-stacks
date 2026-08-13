@@ -1,0 +1,11 @@
+{
+  "id": "open-meteo",
+  "name": "Open Meteo",
+  "description": "Self-hosted Open Meteo deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "awesome-selfhosted"
+  ]
+}

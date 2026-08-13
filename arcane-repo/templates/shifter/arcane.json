@@ -1,0 +1,11 @@
+{
+  "id": "shifter",
+  "name": "Shifter",
+  "description": "Self-hosted Shifter deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "awesome-selfhosted"
+  ]
+}

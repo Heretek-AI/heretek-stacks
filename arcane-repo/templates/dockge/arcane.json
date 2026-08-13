@@ -1,0 +1,11 @@
+{
+  "id": "dockge",
+  "name": "Dockge",
+  "description": "Self-hosted Dockge deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

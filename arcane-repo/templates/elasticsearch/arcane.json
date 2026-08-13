@@ -1,0 +1,11 @@
+{
+  "id": "elasticsearch",
+  "name": "Elasticsearch",
+  "description": "Distributed search and analytics engine for all types of data",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

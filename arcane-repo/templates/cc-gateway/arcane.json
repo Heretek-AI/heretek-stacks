@@ -1,0 +1,12 @@
+{
+  "id": "cc-gateway",
+  "name": "CC Gateway",
+  "description": "Privacy-preserving AI API reverse proxy with identity forwarding — route LLM requests through an identity-aware gateway",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "ai",
+    "proxy",
+    "gateway"
+  ]
+}

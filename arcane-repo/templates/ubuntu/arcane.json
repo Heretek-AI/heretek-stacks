@@ -1,0 +1,11 @@
+{
+  "id": "ubuntu",
+  "name": "Ubuntu",
+  "description": "Ubuntu Linux container — base operating system for development and testing",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "monica",
+  "name": "Monica",
+  "description": "Open-source personal relationship manager (PRM) for managing contacts",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

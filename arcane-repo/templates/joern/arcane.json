@@ -1,0 +1,12 @@
+{
+  "id": "joern",
+  "name": "Joern",
+  "description": "Open-source code analysis platform — generate code property graphs from source code and query them for vulnerabilities, dependencies, control flow, and data flow across multiple languages",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "security",
+    "tools",
+    "research"
+  ]
+}

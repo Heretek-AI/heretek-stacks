@@ -1,0 +1,15 @@
+{
+  "id": "rowboat",
+  "name": "Rowboat",
+  "description": "Open-source AI coworker with knowledge graph — turns work into a knowledge graph and acts on it",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "type": "custom-build",
+  "image": "ghcr.io/heretek-ai/arcane-repo/rowboat:latest",
+  "tags": [
+    "ai",
+    "multi-service"
+  ],
+  "upstream": "https://github.com/rowboatlabs/rowboat",
+  "stars": 13200
+}

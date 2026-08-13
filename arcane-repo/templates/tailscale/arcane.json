@@ -1,0 +1,12 @@
+{
+  "id": "tailscale",
+  "name": "Tailscale",
+  "description": "Self-hosted Tailscale deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "ai",
+    "umbrel"
+  ]
+}

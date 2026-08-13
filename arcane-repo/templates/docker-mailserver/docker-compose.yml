@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  docker-mailserver:
+    image: ghcr.io/docker-mailserver/docker-mailserver:latest
+    container_name: docker-mailserver
+    hostname: docker-mailserver
+    ports:
+      - "${DOCKER_MAILSERVER_PORT:-8080}:8080"
+    volumes:
+      - docker-mailserver_data:/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "--no-verbose", "--tries=1", "--spider", "http://localhost:8080/"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+
+volumes:
+  docker-mailserver_data:
+    name: docker-mailserver_data

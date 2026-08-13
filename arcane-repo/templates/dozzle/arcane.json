@@ -1,0 +1,11 @@
+{
+  "id": "dozzle",
+  "name": "Dozzle",
+  "description": "Self-hosted Dozzle deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

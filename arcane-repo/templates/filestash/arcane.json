@@ -1,0 +1,12 @@
+{
+  "id": "filestash",
+  "name": "Filestash",
+  "description": "Self-hosted Filestash deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "storage",
+    "portainer"
+  ]
+}

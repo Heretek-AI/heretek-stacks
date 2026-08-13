@@ -1,0 +1,11 @@
+{
+  "id": "shynet",
+  "name": "Shynet",
+  "description": "Shynet web analytics — privacy-friendly, cookie-free analytics. No Docker image or upstream Dockerfile exists; this template provides an informational API stub",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "analytics",
+    "non-serviceable"
+  ]
+}

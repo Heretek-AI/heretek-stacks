@@ -1,0 +1,12 @@
+{
+  "id": "filepizza",
+  "name": "Filepizza",
+  "description": "Self-hosted Filepizza deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "storage",
+    "portainer"
+  ]
+}

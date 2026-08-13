@@ -1,0 +1,11 @@
+{
+  "id": "iperf",
+  "name": "Iperf",
+  "description": "Self-hosted Iperf deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

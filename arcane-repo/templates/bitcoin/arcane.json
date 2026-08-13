@@ -1,0 +1,11 @@
+{
+  "id": "bitcoin",
+  "name": "Bitcoin",
+  "description": "Self-hosted Bitcoin deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "umbrel"
+  ]
+}

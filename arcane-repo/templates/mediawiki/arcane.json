@@ -1,0 +1,12 @@
+{
+  "id": "mediawiki",
+  "name": "Mediawiki",
+  "description": "The wiki engine that powers Wikipedia — collaborative documentation platform",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "cms",
+    "yunohost"
+  ]
+}

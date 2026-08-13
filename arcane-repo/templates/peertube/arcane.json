@@ -1,0 +1,11 @@
+{
+  "id": "peertube",
+  "name": "Peertube",
+  "description": "Self-hosted Peertube deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "yunohost"
+  ]
+}

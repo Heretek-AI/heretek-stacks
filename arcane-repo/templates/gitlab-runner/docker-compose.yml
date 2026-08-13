@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  gitlab-runner:
+    image: docker.io/gitlab/gitlab-runner:latest
+    container_name: gitlab-runner
+    hostname: gitlab-runner
+    ports:
+      - "${GITLAB_RUNNER_PORT:-80}:80"
+    volumes:
+      - gitlab-runner_data:/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "--no-verbose", "--tries=1", "--spider", "http://localhost:80/"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+
+volumes:
+  gitlab-runner_data:
+    name: gitlab-runner_data

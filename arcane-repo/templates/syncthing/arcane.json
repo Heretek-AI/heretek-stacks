@@ -1,0 +1,12 @@
+{
+  "id": "syncthing",
+  "name": "Syncthing",
+  "description": "Self-hosted Syncthing deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "storage",
+    "umbrel"
+  ]
+}

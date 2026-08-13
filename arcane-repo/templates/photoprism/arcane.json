@@ -1,0 +1,11 @@
+{
+  "id": "photoprism",
+  "name": "PhotoPrism",
+  "description": "AI-powered photo management with automatic tagging and face recognition",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "ai",
+    "self-hosted"
+  ]
+}

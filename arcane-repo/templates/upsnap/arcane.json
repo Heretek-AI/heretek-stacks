@@ -1,0 +1,11 @@
+{
+  "id": "upsnap",
+  "name": "Upsnap",
+  "description": "Self-hosted Upsnap deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

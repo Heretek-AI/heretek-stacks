@@ -1,0 +1,11 @@
+{
+  "id": "readarr",
+  "name": "Readarr",
+  "description": "Self-hosted Readarr deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "umbrel"
+  ]
+}

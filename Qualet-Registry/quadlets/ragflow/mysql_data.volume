@@ -1,0 +1,9 @@
+# MySQL Data Volume
+# Podman Quadlet volume definition for RAGFlow
+
+[Volume]
+VolumeName=mysql_data
+Driver=local
+
+[Label]
+Description=MySQL persistent data for RAGFlow

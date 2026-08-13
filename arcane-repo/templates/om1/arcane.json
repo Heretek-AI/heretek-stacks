@@ -1,0 +1,13 @@
+{
+  "id": "om1",
+  "name": "OM1",
+  "description": "Modular AI Runtime for Robots — multi-modal AI agent with vision, audio, speech processing, and hardware integration (headless container mode with hardware passthrough support)",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "upstream": "https://github.com/OpenMind/OM1",
+  "image": "ghcr.io/heretek-ai/arcane-repo/om1:latest",
+  "tags": [
+    "ai",
+    "agents"
+  ]
+}

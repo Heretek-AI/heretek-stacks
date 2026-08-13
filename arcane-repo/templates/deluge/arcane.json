@@ -1,0 +1,11 @@
+{
+  "id": "deluge",
+  "name": "Deluge",
+  "description": "Self-hosted Deluge deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

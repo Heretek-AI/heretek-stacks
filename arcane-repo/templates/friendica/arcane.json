@@ -1,0 +1,11 @@
+{
+  "id": "friendica",
+  "name": "Friendica",
+  "description": "Decentralized social networking platform in the Fediverse ecosystem",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "yunohost"
+  ]
+}

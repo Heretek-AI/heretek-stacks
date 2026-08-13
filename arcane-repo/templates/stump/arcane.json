@@ -1,0 +1,11 @@
+{
+  "id": "stump",
+  "name": "Stump",
+  "description": "Self-hosted Stump deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

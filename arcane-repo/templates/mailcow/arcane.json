@@ -1,0 +1,10 @@
+{
+  "id": "mailcow",
+  "name": "Mailcow",
+  "description": "Mailcow mail server suite — full email stack with Postfix, Dovecot, Rspamd, SOGo, and more. The dockerized version is its own compose repo (circular dependency); this template provides an informational API stub",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "non-serviceable"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "pentagi",
+  "name": "PentaGI",
+  "description": "AI penetration testing with autonomous security assessment",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "security",
+    "ai",
+    "automation"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "reiverr",
+  "name": "Reiverr",
+  "description": "Self-hosted Reiverr deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "yunohost"
+  ]
+}

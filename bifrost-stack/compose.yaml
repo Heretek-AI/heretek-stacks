@@ -1,0 +1,75 @@
+services:
+  redis:
+    image: redis/redis-stack-server:latest
+    container_name: bifrost-redis
+    command: ["redis-stack-server", "--appendonly", "yes"]
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    networks:
+      - bifrost-net
+    restart: unless-stopped
+
+  db:
+    image: postgres:16
+    restart: always
+    container_name: bifrost-db
+    environment:
+      POSTGRES_DB: bifrost_db
+      POSTGRES_USER: llmproxy
+      POSTGRES_PASSWORD: dbpassword9090
+    volumes:
+      - bifrost_db_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -d bifrost_db -U llmproxy"]
+      interval: 1s
+      timeout: 5s
+      retries: 10
+    networks:
+      - bifrost-net
+
+  bifrost:
+    image: maximhq/bifrost:latest
+    container_name: bifrost-proxy
+    env_file:
+      - .env
+    ports:
+      - "8080:8080"
+    # Map LEMONADE_HOST_IP to host.docker.internal 
+    extra_hosts:
+      - "host.docker.internal:${LEMONADE_HOST_IP:-192.168.31.246}"
+    environment:
+      # Bifrost Docker Performance Tuning
+      - GOGC=200
+      - GOMEMLIMIT=3600MiB
+      - BIFROST_CONFIG=/app/data/config.json
+    volumes:
+      # Mount the configuration file to tell Bifrost how to connect to Postgres/Redis
+      - ./data:/app/data:z
+    healthcheck:
+      test: ["CMD", "curl", "-sf", "http://localhost:8080/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 10s
+    depends_on:
+      redis:
+        condition: service_healthy
+      db:
+        condition: service_healthy
+    networks:
+      - bifrost-net
+    restart: unless-stopped
+
+
+volumes:
+  redis_data:
+  bifrost_db_data:
+
+networks:
+  bifrost-net:
+    driver: bridge

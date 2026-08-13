@@ -1,0 +1,11 @@
+{
+  "id": "dashdot",
+  "name": "Dashdot",
+  "description": "Self-hosted Dashdot deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

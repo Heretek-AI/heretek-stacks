@@ -1,0 +1,11 @@
+{
+  "id": "wallabag",
+  "name": "Wallabag",
+  "description": "Self-hosted Wallabag deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

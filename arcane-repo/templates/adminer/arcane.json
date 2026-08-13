@@ -1,0 +1,11 @@
+{
+  "id": "adminer",
+  "name": "Adminer",
+  "description": "Lightweight web-based database management tool (MySQL, PostgreSQL, SQLite, and more)",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "yunohost"
+  ]
+}

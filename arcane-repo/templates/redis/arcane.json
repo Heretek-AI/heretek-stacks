@@ -1,0 +1,11 @@
+{
+  "id": "redis",
+  "name": "Redis",
+  "description": "In-memory data structure store — database, cache, and message broker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

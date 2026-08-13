@@ -1,0 +1,12 @@
+{
+  "id": "wikijs",
+  "name": "Wikijs",
+  "description": "Self-hosted Wikijs deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "cms",
+    "portainer"
+  ]
+}

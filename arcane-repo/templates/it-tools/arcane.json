@@ -1,0 +1,11 @@
+{
+  "id": "it-tools",
+  "name": "It Tools",
+  "description": "Self-hosted It Tools deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

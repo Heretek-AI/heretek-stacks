@@ -1,0 +1,28 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Backups
+backups/
+
+# Runtime state
+logs/
+mitm_mcp_traffic.db
+
+# OS / editor
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Docker
+**/*.pid
+
+# LibreChat runtime
+librechat/uploads/
+
+# Local node venvs / pyc
+__pycache__/
+*.pyc
+.venv/

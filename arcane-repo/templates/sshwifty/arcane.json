@@ -1,0 +1,11 @@
+{
+  "id": "sshwifty",
+  "name": "Sshwifty",
+  "description": "Self-hosted Sshwifty deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

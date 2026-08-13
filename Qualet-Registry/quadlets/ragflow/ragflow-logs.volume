@@ -1,0 +1,9 @@
+# RAGFlow Logs Volume
+# Podman Quadlet volume definition for RAGFlow
+
+[Volume]
+VolumeName=ragflow-logs
+Driver=local
+
+[Label]
+Description=RAGFlow application logs

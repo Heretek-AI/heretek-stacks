@@ -1,0 +1,11 @@
+{
+  "id": "ketesa",
+  "name": "Ketesa",
+  "description": "Self-hosted Ketesa deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "yunohost"
+  ]
+}

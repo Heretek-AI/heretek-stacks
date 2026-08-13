@@ -1,0 +1,11 @@
+{
+  "id": "shields",
+  "name": "Shields",
+  "description": "Self-hosted Shields deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "yunohost"
+  ]
+}

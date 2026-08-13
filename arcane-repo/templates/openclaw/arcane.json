@@ -1,0 +1,11 @@
+{
+  "id": "openclaw",
+  "name": "OpenClaw",
+  "description": "Community and event platform API server — a modern Node.js backend with PostgreSQL, ready for extension",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "api",
+    "non-serviceable"
+  ]
+}

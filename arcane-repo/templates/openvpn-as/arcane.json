@@ -1,0 +1,11 @@
+{
+  "id": "openvpn-as",
+  "name": "Openvpn As",
+  "description": "Self-hosted Openvpn As deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

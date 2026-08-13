@@ -1,0 +1,11 @@
+{
+  "id": "rclone",
+  "name": "Rclone",
+  "description": "Self-hosted Rclone deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "yunohost"
+  ]
+}

@@ -1,0 +1,16 @@
+# Podman Auto-Update Timer
+# Systemd timer for automatic container updates
+# Location: /etc/systemd/system/podman-auto-update.timer (system-wide)
+# or: ~/.config/systemd/user/podman-auto-update.timer (user)
+
+[Unit]
+Description=Podman Auto-Update Timer
+Documentation=man:podman-auto-update(1)
+
+[Timer]
+OnCalendar=daily
+Persistent=true
+RandomizedDelaySec=3600
+
+[Install]
+WantedBy=timers.target

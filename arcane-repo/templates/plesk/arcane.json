@@ -1,0 +1,11 @@
+{
+  "id": "plesk",
+  "name": "Plesk",
+  "description": "Self-hosted Plesk deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

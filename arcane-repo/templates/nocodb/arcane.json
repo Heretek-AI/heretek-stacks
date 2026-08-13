@@ -1,0 +1,11 @@
+{
+  "id": "nocodb",
+  "name": "Nocodb",
+  "description": "Open-source Airtable alternative — create spreadsheets, forms, kanban boards, and galleries with a no-code interface",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

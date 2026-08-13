@@ -1,0 +1,11 @@
+{
+  "id": "fizzy",
+  "name": "Fizzy",
+  "description": "Self-hosted Fizzy deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "umbrel"
+  ]
+}

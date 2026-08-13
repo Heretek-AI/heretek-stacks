@@ -1,0 +1,14 @@
+{
+  "id": "docker-mailserver",
+  "name": "Docker Mailserver",
+  "description": "Self-hosted Docker Mailserver deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "ai",
+    "communication",
+    "devops",
+    "awesome-selfhosted"
+  ]
+}

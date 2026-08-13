@@ -1,0 +1,11 @@
+{
+  "id": "spip",
+  "name": "Spip",
+  "description": "Self-hosted Spip deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "yunohost"
+  ]
+}

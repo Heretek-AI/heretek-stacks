@@ -1,0 +1,12 @@
+{
+  "id": "harness",
+  "name": "Harness",
+  "description": "AI-native software delivery platform for CI/CD, feature flags, and chaos engineering",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "devops",
+    "automation",
+    "paas"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "go-socks5-proxy",
+  "name": "Go Socks5 Proxy",
+  "description": "Self-hosted Go Socks5 Proxy deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

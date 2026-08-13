@@ -1,0 +1,11 @@
+{
+  "id": "phpmyadmin",
+  "name": "Phpmyadmin",
+  "description": "Popular web-based MySQL and MariaDB database administration tool",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "yunohost"
+  ]
+}

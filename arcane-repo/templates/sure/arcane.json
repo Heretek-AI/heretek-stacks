@@ -1,0 +1,11 @@
+{
+  "id": "sure",
+  "name": "Sure",
+  "description": "Self-hosted Sure deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "awesome-selfhosted"
+  ]
+}

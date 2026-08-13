@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  calibre-web-automated:
+    image: ghcr.io/crocodilestick/calibre-web-automated:latest
+    container_name: calibre-web-automated
+    hostname: calibre-web-automated
+    ports:
+      - "${CALIBRE_WEB_AUTOMATED_PORT:-8083}:8083"
+    volumes:
+      - calibre-web-automated_data:/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "--no-verbose", "--tries=1", "--spider", "http://localhost:8083/"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+
+volumes:
+  calibre-web-automated_data:
+    name: calibre-web-automated_data

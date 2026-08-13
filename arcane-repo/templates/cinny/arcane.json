@@ -1,0 +1,12 @@
+{
+  "id": "cinny",
+  "name": "Cinny",
+  "description": "Self-hosted Cinny deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "devops",
+    "yunohost"
+  ]
+}

@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  qbittorrent:
+    image: ghcr.io/linuxserver/qbittorrent:latest
+    container_name: qbittorrent
+    hostname: qbittorrent
+    ports:
+      - "${QBITTORRENT_PORT:-8080}:8080"
+    volumes:
+      - qbittorrent_data:/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "--no-verbose", "--tries=1", "--spider", "http://localhost:8080/"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+
+volumes:
+  qbittorrent_data:
+    name: qbittorrent_data

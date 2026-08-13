@@ -1,0 +1,11 @@
+{
+  "id": "affine",
+  "name": "Affine",
+  "description": "Open-source knowledge base and document workspace with real-time collaboration, whiteboards, and markdown support",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "umbrel"
+  ]
+}

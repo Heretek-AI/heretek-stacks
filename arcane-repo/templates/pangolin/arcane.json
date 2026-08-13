@@ -1,0 +1,11 @@
+{
+  "id": "pangolin",
+  "name": "Pangolin",
+  "description": "Self-hosted Pangolin deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "awesome-selfhosted"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "matomo",
+  "name": "Matomo",
+  "description": "Open-source web analytics platform — a privacy-friendly alternative to Google Analytics",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

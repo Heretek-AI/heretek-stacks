@@ -1,0 +1,11 @@
+{
+  "id": "owncast",
+  "name": "Owncast",
+  "description": "Self-hosted Owncast deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "yunohost"
+  ]
+}

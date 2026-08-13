@@ -1,0 +1,11 @@
+{
+  "id": "ombi",
+  "name": "Ombi",
+  "description": "Self-hosted Ombi deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "yunohost"
+  ]
+}

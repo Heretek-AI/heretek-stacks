@@ -1,0 +1,12 @@
+{
+  "id": "parseable",
+  "name": "Parseable",
+  "description": "Observability platform for log analytics and event data at scale",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "observability",
+    "analytics",
+    "monitoring"
+  ]
+}

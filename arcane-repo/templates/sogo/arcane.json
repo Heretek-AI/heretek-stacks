@@ -1,0 +1,11 @@
+{
+  "id": "sogo",
+  "name": "Sogo",
+  "description": "Self-hosted Sogo deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "yunohost"
+  ]
+}

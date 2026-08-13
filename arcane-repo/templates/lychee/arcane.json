@@ -1,0 +1,11 @@
+{
+  "id": "lychee",
+  "name": "Lychee",
+  "description": "Self-hosted Lychee deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

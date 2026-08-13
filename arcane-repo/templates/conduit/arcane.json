@@ -1,0 +1,11 @@
+{
+  "id": "conduit",
+  "name": "Conduit",
+  "description": "Self-hosted Conduit deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "yunohost"
+  ]
+}

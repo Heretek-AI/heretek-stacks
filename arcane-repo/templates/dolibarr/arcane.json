@@ -1,0 +1,11 @@
+{
+  "id": "dolibarr",
+  "name": "Dolibarr",
+  "description": "Self-hosted Dolibarr deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "yunohost"
+  ]
+}

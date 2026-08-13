@@ -1,0 +1,11 @@
+{
+  "id": "flarum",
+  "name": "Flarum",
+  "description": "Self-hosted Flarum deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "yunohost"
+  ]
+}

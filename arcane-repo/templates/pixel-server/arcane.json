@@ -1,0 +1,11 @@
+{
+  "id": "pixel-server",
+  "name": "Pixel Server",
+  "description": "Self-hosted Pixel Server deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

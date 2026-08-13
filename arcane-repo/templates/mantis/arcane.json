@@ -1,0 +1,11 @@
+{
+  "id": "mantis",
+  "name": "Mantis",
+  "description": "Self-hosted Mantis deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "yunohost"
+  ]
+}

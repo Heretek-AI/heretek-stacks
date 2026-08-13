@@ -1,0 +1,11 @@
+{
+  "id": "homeassistant",
+  "name": "Homeassistant",
+  "description": "Self-hosted Homeassistant deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "yunohost"
+  ]
+}

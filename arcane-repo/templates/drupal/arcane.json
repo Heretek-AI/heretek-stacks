@@ -1,0 +1,11 @@
+{
+  "id": "drupal",
+  "name": "Drupal",
+  "description": "Powerful open-source content management framework for building websites and applications",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

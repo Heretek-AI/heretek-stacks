@@ -1,0 +1,12 @@
+{
+  "id": "litechat",
+  "name": "Litechat",
+  "description": "Self-hosted Litechat deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "communication",
+    "yunohost"
+  ]
+}

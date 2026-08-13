@@ -1,0 +1,11 @@
+{
+  "id": "chiefonboarding",
+  "name": "Chiefonboarding",
+  "description": "Self-hosted Chiefonboarding deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

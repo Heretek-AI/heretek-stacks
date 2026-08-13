@@ -1,0 +1,11 @@
+{
+  "id": "gotenberg",
+  "name": "Gotenberg",
+  "description": "Self-hosted Gotenberg deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

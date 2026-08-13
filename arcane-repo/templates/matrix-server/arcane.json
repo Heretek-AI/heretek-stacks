@@ -1,0 +1,12 @@
+{
+  "id": "matrix-server",
+  "name": "Matrix Server",
+  "description": "Lightweight Matrix homeserver powered by Conduit — a fast Rust implementation of the Matrix protocol for federated chat",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "chat",
+    "communication",
+    "infrastructure"
+  ]
+}

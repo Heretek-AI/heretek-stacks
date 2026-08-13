@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  backrest:
+    image: ghcr.io/garethgeorge/backrest:latest
+    container_name: backrest
+    hostname: backrest
+    ports:
+      - "${BACKREST_PORT:-8080}:8080"
+    volumes:
+      - backrest_data:/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "--no-verbose", "--tries=1", "--spider", "http://localhost:8080/"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+
+volumes:
+  backrest_data:
+    name: backrest_data

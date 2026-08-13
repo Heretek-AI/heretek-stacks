@@ -1,0 +1,12 @@
+{
+  "id": "docker-elk",
+  "name": "Docker ELK Stack",
+  "description": "Elasticsearch, Logstash, and Kibana stack for centralized log aggregation, search, and visualization — production-ready with health checks on all core services",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "observability",
+    "monitoring",
+    "analytics"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "nodebb",
+  "name": "Nodebb",
+  "description": "Self-hosted Nodebb deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "yunohost"
+  ]
+}

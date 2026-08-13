@@ -1,0 +1,11 @@
+{
+  "id": "beaver-habit-tracker",
+  "name": "Beaver Habit Tracker",
+  "description": "Self-hosted habit tracking application that helps you build and maintain daily habits with a clean, minimal interface.",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "awesome-selfhosted"
+  ]
+}

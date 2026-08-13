@@ -1,0 +1,12 @@
+{
+  "id": "typesense",
+  "name": "TypeSense",
+  "description": "Open-source, typo-tolerant search engine with instant results",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "search",
+    "database",
+    "api"
+  ]
+}

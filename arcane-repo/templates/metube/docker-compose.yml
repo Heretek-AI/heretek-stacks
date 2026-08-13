@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  metube:
+    image: ghcr.io/alexta69/metube:latest
+    container_name: metube
+    hostname: metube
+    ports:
+      - "${METUBE_PORT:-8080}:8080"
+    volumes:
+      - metube_data:/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "--no-verbose", "--tries=1", "--spider", "http://localhost:8080/"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+
+volumes:
+  metube_data:
+    name: metube_data

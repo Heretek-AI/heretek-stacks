@@ -1,0 +1,11 @@
+{
+  "id": "couchdb",
+  "name": "Couchdb",
+  "description": "Open-source document-oriented NoSQL database with multi-master replication",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "yunohost"
+  ]
+}

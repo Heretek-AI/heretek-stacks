@@ -1,0 +1,11 @@
+{
+  "id": "docsgpt",
+  "name": "DocsGPT",
+  "description": "AI-powered documentation assistant — chat with your documentation using LLMs",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "ai",
+    "rag"
+  ]
+}

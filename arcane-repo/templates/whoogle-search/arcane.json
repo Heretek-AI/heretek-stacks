@@ -1,0 +1,11 @@
+{
+  "id": "whoogle-search",
+  "name": "Whoogle Search",
+  "description": "Self-hosted Whoogle Search deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "umbrel"
+  ]
+}

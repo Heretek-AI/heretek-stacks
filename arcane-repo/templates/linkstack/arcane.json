@@ -1,0 +1,11 @@
+{
+  "id": "linkstack",
+  "name": "Linkstack",
+  "description": "Self-hosted Linkstack deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

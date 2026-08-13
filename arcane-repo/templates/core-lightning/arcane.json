@@ -1,0 +1,11 @@
+{
+  "id": "core-lightning",
+  "name": "Core Lightning",
+  "description": "Self-hosted Core Lightning deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "umbrel"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "archisteamfarm",
+  "name": "Archisteamfarm",
+  "description": "Self-hosted Archisteamfarm deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

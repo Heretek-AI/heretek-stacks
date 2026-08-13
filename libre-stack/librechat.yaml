@@ -1,0 +1,61 @@
+version: 1.2.1
+cache: true
+
+# Auth: admin-provisioned only, no public signup
+registration:
+  closed: true
+
+# Endpoint: custom OpenAI-compatible Lemonade on host LAN
+endpoints:
+  custom:
+    - name: "Lemonade"
+      apiKey: "${LEMONADE_API_KEY}"
+      baseURL: "${LEMONADE_BASE_URL}"
+      models:
+        default: ["${LEMONADE_DEFAULT_MODEL}"]
+        fetch: true
+
+# MCP servers (stdio — npx subprocesses spawned by the librechat container).
+# Backends stay in compose.yaml (searxng, camofox-browser, firecrawl-api).
+# Each MCP package wraps one backend's HTTP API as a tool surface.
+mcpServers:
+  firecrawl:
+    type: "stdio"
+    command: "npx"
+    args: ["-y", "firecrawl-mcp"]
+    env:
+      FIRECRAWL_API_KEY: "${FIRECRAWL_API_KEY}"
+      FIRECRAWL_API_URL: "http://firecrawl-api:3002"
+    timeout: 60000
+  searxng:
+    type: "stdio"
+    command: "npx"
+    args: ["-y", "mcp-searxng"]
+    env:
+      SEARXNG_URL: "http://searxng:8080"
+    timeout: 60000
+  camofox:
+    type: "stdio"
+    command: "npx"
+    args: ["-y", "camofox-mcp"]
+    env:
+      CAMOFOX_BROWSER_URL: "http://camofox-browser:9377"
+      CAMOFOX_API_KEY: "${CAMOFOX_API_KEY}"
+    timeout: 120000
+
+# File uploads + RAG
+fileConfig:
+  endpoints:
+    default:
+      fileSizeLimitMB: 100
+      serverFileSizeLimitMB: 100
+
+# Cross-session memory (per user, persisted in mongo)
+memory:
+  disabled: false
+
+# Interface
+interface:
+  customWelcome: "Private research assistant — search, scrape, browse."
+  modelSelect: true
+  agents: true

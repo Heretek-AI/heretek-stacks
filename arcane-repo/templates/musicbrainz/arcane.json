@@ -1,0 +1,12 @@
+{
+  "id": "musicbrainz",
+  "name": "Musicbrainz",
+  "description": "Self-hosted Musicbrainz deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "ai",
+    "portainer"
+  ]
+}

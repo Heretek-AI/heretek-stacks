@@ -1,0 +1,11 @@
+{
+  "id": "shipshipship",
+  "name": "Shipshipship",
+  "description": "Self-hosted Shipshipship deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "awesome-selfhosted"
+  ]
+}

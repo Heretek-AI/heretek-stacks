@@ -1,0 +1,11 @@
+{
+  "id": "langfuse",
+  "name": "Langfuse",
+  "description": "Self-hosted Langfuse deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "awesome-selfhosted"
+  ]
+}

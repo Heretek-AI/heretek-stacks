@@ -1,0 +1,11 @@
+{
+  "id": "paperless-ngx",
+  "name": "Paperless Ngx",
+  "description": "Self-hosted document management system that scans, indexes, and archives paper documents with full-text search",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

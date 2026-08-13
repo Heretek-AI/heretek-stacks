@@ -1,0 +1,11 @@
+{
+  "id": "pihole",
+  "name": "Pihole",
+  "description": "Self-hosted Pihole deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "yunohost"
+  ]
+}

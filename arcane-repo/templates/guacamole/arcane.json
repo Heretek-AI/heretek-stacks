@@ -1,0 +1,11 @@
+{
+  "id": "guacamole",
+  "name": "Guacamole",
+  "description": "Self-hosted Guacamole deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

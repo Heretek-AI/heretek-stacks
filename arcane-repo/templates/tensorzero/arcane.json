@@ -1,0 +1,14 @@
+{
+  "id": "tensorzero",
+  "name": "TensorZero",
+  "description": "Open platform for AI agent evaluation, testing, and monitoring",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "ai",
+    "llm",
+    "gateway",
+    "inference",
+    "observability"
+  ]
+}

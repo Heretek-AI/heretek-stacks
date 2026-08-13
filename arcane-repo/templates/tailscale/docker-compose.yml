@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  tailscale:
+    image: ghcr.io/tailscale/tailscale:latest
+    container_name: tailscale
+    hostname: tailscale
+    ports:
+      - "${TAILSCALE_PORT:-8080}:8080"
+    volumes:
+      - tailscale_data:/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "--no-verbose", "--tries=1", "--spider", "http://localhost:8080/"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+
+volumes:
+  tailscale_data:
+    name: tailscale_data

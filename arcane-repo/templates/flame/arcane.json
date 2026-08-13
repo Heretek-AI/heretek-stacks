@@ -1,0 +1,11 @@
+{
+  "id": "flame",
+  "name": "Flame",
+  "description": "Self-hosted Flame deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

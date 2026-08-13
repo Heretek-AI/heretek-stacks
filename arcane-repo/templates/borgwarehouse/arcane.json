@@ -1,0 +1,11 @@
+{
+  "id": "borgwarehouse",
+  "name": "Borgwarehouse",
+  "description": "Self-hosted Borgwarehouse deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "yunohost"
+  ]
+}

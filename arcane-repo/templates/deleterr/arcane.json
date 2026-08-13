@@ -1,0 +1,11 @@
+{
+  "id": "deleterr",
+  "name": "Deleterr",
+  "description": "Self-hosted Deleterr deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "awesome-selfhosted"
+  ]
+}

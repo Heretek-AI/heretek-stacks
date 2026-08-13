@@ -1,0 +1,11 @@
+{
+  "id": "odoo",
+  "name": "Odoo",
+  "description": "Self-hosted Odoo deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

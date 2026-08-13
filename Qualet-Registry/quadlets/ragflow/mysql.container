@@ -1,0 +1,56 @@
+# MySQL Container for RAGFlow
+# Podman Quadlet definition with auto-update
+# Location: ~/.config/containers/systemd/mysql.container
+# or: /etc/containers/systemd/mysql.container (system-wide)
+
+[Unit]
+Description=MySQL for RAGFlow
+Documentation=https://hub.docker.com/_/mysql
+After=network.target
+Wants=network-online.target
+
+[Container]
+Image=docker.io/library/mysql:8.0.39
+ContainerName=ragflow-mysql
+
+# Network
+Network=ragflow.network
+HostName=mysql
+
+# Ports - expose to host for external access
+PublishPort=5455:3306
+
+# Environment Variables
+Environment=MYSQL_ROOT_PASSWORD=infini_rag_flow
+Environment=MYSQL_DATABASE=rag_flow
+
+# Volumes
+Volume=mysql_data.volume:/var/lib/mysql
+
+# Command Arguments (MySQL configuration)
+Exec=--max_connections=1000
+Exec=--character-set-server=utf8mb4
+Exec=--collation-server=utf8mb4_unicode_ci
+Exec=--default-authentication-plugin=mysql_native_password
+Exec=--tls_version=TLSv1.2,TLSv1.3
+
+# Health Check
+HealthCmd=mysqladmin ping -h localhost -uroot -pinfini_rag_flow
+HealthInterval=10s
+HealthTimeout=10s
+HealthRetries=120
+HealthStartPeriod=30s
+
+# Auto-Update Configuration
+AutoUpdate=registry
+PullPolicy=always
+
+# Restart Policy
+Restart=unless-stopped
+
+[Service]
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

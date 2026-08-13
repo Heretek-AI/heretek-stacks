@@ -1,0 +1,13 @@
+version: "3.8"
+
+services:
+  nanobot:
+    image: ghcr.io/arcane-repo/nanobot:latest
+    container_name: nanobot
+    hostname: nanobot
+    ports:
+      - "${NANOBOT_PORT:-8000}:8000"
+    restart: unless-stopped
+    environment:
+      - NANOBOT_PORT=${NANOBOT_PORT:-8000}
+

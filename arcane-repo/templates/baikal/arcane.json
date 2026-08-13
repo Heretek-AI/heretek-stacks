@@ -1,0 +1,12 @@
+{
+  "id": "baikal",
+  "name": "Baikal",
+  "description": "Self-hosted Baikal deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "ai",
+    "portainer"
+  ]
+}

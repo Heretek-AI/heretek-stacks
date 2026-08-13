@@ -1,0 +1,11 @@
+{
+  "id": "fossflow",
+  "name": "Fossflow",
+  "description": "Self-hosted Fossflow deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "umbrel"
+  ]
+}

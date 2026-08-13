@@ -1,0 +1,13 @@
+{
+  "id": "xiaomusic",
+  "name": "Xiaomusic",
+  "description": "Xiaomi smart speaker music player with LLM integration — control your Xiaomi speaker with natural language music requests. Custom-build from hanxi/xiaomusic source",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "llm",
+    "ai",
+    "automation",
+    "entertainment"
+  ]
+}

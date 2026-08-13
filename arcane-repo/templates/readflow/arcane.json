@@ -1,0 +1,11 @@
+{
+  "id": "readflow",
+  "name": "Readflow",
+  "description": "Self-hosted Readflow deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "yunohost"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "mtg",
+  "name": "Mtg",
+  "description": "Self-hosted Mtg deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "yunohost"
+  ]
+}

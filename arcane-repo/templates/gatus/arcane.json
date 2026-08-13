@@ -1,0 +1,11 @@
+{
+  "id": "gatus",
+  "name": "Gatus",
+  "description": "Self-hosted Gatus deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

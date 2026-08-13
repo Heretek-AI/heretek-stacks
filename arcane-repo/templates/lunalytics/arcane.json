@@ -1,0 +1,11 @@
+{
+  "id": "lunalytics",
+  "name": "Lunalytics",
+  "description": "Self-hosted Lunalytics deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

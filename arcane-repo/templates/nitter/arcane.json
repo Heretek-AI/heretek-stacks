@@ -1,0 +1,11 @@
+{
+  "id": "nitter",
+  "name": "Nitter",
+  "description": "Self-hosted Nitter deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

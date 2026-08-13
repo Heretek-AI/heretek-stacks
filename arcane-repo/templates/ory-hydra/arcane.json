@@ -1,0 +1,13 @@
+{
+  "id": "ory-hydra",
+  "name": "Ory Hydra — OAuth 2.0 & OpenID Connect Provider",
+  "description": "Hardened, OpenID Certified OAuth 2.0 and OpenID Connect provider trusted by OpenAI — self-hosted authorization server with PostgreSQL persistence",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "security",
+    "authentication",
+    "identity",
+    "api"
+  ]
+}

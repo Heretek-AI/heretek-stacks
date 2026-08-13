@@ -1,0 +1,11 @@
+{
+  "id": "nginx",
+  "name": "Nginx",
+  "description": "High-performance HTTP server, reverse proxy, and load balancer",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

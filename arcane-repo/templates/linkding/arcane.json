@@ -1,0 +1,11 @@
+{
+  "id": "linkding",
+  "name": "Linkding",
+  "description": "Self-hosted Linkding deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

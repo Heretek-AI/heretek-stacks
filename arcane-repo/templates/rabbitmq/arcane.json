@@ -1,0 +1,11 @@
+{
+  "id": "rabbitmq",
+  "name": "Rabbitmq",
+  "description": "Open-source message broker supporting multiple messaging protocols",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

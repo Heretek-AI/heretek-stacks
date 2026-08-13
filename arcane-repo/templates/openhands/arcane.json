@@ -1,0 +1,11 @@
+{
+  "id": "openhands",
+  "name": "Openhands",
+  "description": "Self-hosted Openhands deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "umbrel"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "dokploy",
+  "name": "Dokploy",
+  "description": "Self-hosted deployment platform for applications and databases",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "paas",
+    "devops",
+    "platform"
+  ]
+}

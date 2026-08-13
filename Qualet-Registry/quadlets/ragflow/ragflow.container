@@ -1,0 +1,55 @@
+# RAGFlow Main Container
+# Podman Quadlet definition with auto-update
+# Location: ~/.config/containers/systemd/ragflow.container
+# or: /etc/containers/systemd/ragflow.container (system-wide)
+
+[Unit]
+Description=RAGFlow - Open-source RAG Engine
+Documentation=https://ragflow.io/docs
+Requires=elasticsearch.service mysql.service redis.service minio.service
+After=elasticsearch.service mysql.service redis.service minio.service
+BindsTo=elasticsearch.service mysql.service redis.service minio.service
+
+[Container]
+Image=docker.io/infiniflow/ragflow:v0.24.0
+ContainerName=ragflow
+
+# Network
+Network=ragflow.network
+
+# Ports - Web Interface and API
+PublishPort=80:80
+PublishPort=443:443
+PublishPort=9380:9380
+PublishPort=9381:9381
+PublishPort=9382:9382
+
+# Environment File
+EnvironmentFile=ragflow-env.env
+
+# Volumes
+Volume=ragflow-logs.volume:/ragflow/logs
+
+# Extra Hosts for Docker compatibility
+AddHost=host.docker.internal:host-gateway
+
+# Health Check
+HealthCmd=curl -f http://localhost:9380/api/health || exit 1
+HealthInterval=30s
+HealthTimeout=10s
+HealthRetries=3
+HealthStartPeriod=120s
+
+# Auto-Update Configuration
+AutoUpdate=registry
+PullPolicy=always
+
+# Restart Policy
+Restart=unless-stopped
+
+[Service]
+Restart=on-failure
+RestartSec=30
+
+[Install]
+WantedBy=multi-user.target

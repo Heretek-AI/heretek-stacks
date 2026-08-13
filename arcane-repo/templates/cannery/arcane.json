@@ -1,0 +1,11 @@
+{
+  "id": "cannery",
+  "name": "Cannery",
+  "description": "Self-hosted pantry and food inventory tracker that helps manage stored food, expiration dates, and stock levels.",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "awesome-selfhosted"
+  ]
+}

@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  cloudflared:
+    image: docker.io/cloudflare/cloudflared:latest
+    container_name: cloudflared
+    hostname: cloudflared
+    ports:
+      - "${CLOUDFLARED_PORT:-8080}:8080"
+    volumes:
+      - cloudflared_data:/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "--no-verbose", "--tries=1", "--spider", "http://localhost:8080/"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+
+volumes:
+  cloudflared_data:
+    name: cloudflared_data

@@ -1,0 +1,12 @@
+{
+  "id": "filebrowser",
+  "name": "Filebrowser",
+  "description": "Self-hosted Filebrowser deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "storage",
+    "portainer"
+  ]
+}

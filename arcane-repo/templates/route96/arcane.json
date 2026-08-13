@@ -1,0 +1,11 @@
+{
+  "id": "route96",
+  "name": "Route96",
+  "description": "Self-hosted Route96 deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "umbrel"
+  ]
+}

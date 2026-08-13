@@ -1,0 +1,12 @@
+{
+  "id": "lobe-chat",
+  "name": "Lobe Chat",
+  "description": "Self-hosted Lobe Chat deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "communication",
+    "umbrel"
+  ]
+}

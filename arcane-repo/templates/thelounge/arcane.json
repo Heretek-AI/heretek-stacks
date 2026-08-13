@@ -1,0 +1,11 @@
+{
+  "id": "thelounge",
+  "name": "Thelounge",
+  "description": "Self-hosted Thelounge deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

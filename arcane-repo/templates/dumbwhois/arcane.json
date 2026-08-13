@@ -1,0 +1,11 @@
+{
+  "id": "dumbwhois",
+  "name": "Dumbwhois",
+  "description": "Self-hosted Dumbwhois deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "yunohost"
+  ]
+}

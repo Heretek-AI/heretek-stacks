@@ -1,0 +1,11 @@
+{
+  "id": "glance",
+  "name": "Glance",
+  "description": "Self-hosted Glance deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

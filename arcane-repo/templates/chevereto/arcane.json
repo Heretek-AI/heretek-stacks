@@ -1,0 +1,11 @@
+{
+  "id": "chevereto",
+  "name": "Chevereto",
+  "description": "Self-hosted Chevereto deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

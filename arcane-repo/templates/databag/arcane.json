@@ -1,0 +1,11 @@
+{
+  "id": "databag",
+  "name": "Databag",
+  "description": "Self-hosted Databag deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

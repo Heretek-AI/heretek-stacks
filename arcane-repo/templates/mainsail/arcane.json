@@ -1,0 +1,12 @@
+{
+  "id": "mainsail",
+  "name": "Mainsail",
+  "description": "Self-hosted Mainsail deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "ai",
+    "umbrel"
+  ]
+}

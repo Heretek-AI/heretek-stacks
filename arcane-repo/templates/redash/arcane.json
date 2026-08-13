@@ -1,0 +1,11 @@
+{
+  "id": "redash",
+  "name": "Redash",
+  "description": "Self-hosted Redash deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "awesome-selfhosted"
+  ]
+}

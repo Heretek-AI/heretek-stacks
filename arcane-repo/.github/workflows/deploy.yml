@@ -1,0 +1,65 @@
+name: Build and Deploy Registry
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'templates/**'
+      - 'schema.json'
+      - 'scripts/build-registry.js'
+      - 'scripts/generate-docs.js'
+      - 'docs/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Build registry.json
+        run: node scripts/build-registry.js
+
+      - name: Install VitePress dependencies
+        run: cd docs && npm ci
+
+      - name: Generate docs from registry
+        run: cd docs && npm run docs:generate
+
+      - name: Build VitePress site
+        run: cd docs && npm run docs:build
+
+      - name: Include registry.json in Pages artifact
+        run: cp registry.json docs/.vitepress/dist/registry.json
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs/.vitepress/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

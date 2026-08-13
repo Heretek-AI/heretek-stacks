@@ -1,0 +1,11 @@
+{
+  "id": "strix",
+  "name": "Strix",
+  "description": "Self-hosted Strix deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "umbrel"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "gancio",
+  "name": "Gancio",
+  "description": "Self-hosted Gancio deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "devops",
+    "yunohost"
+  ]
+}

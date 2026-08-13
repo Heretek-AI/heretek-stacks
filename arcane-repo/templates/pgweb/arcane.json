@@ -1,0 +1,11 @@
+{
+  "id": "pgweb",
+  "name": "Pgweb",
+  "description": "Self-hosted Pgweb deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "yunohost"
+  ]
+}

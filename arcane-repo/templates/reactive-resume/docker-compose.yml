@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  reactive-resume:
+    image: ghcr.io/amruthpillai/reactive-resume:latest
+    container_name: reactive-resume
+    hostname: reactive-resume
+    ports:
+      - "${REACTIVE_RESUME_PORT:-8080}:8080"
+    volumes:
+      - reactive-resume_data:/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "--no-verbose", "--tries=1", "--spider", "http://localhost:8080/"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+
+volumes:
+  reactive-resume_data:
+    name: reactive-resume_data

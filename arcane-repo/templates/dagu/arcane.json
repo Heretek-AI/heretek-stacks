@@ -1,0 +1,11 @@
+{
+  "id": "dagu",
+  "name": "Dagu",
+  "description": "Self-hosted Dagu deployment via Docker",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}

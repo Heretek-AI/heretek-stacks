@@ -1,0 +1,54 @@
+# Redis/Valkey Container for RAGFlow
+# Podman Quadlet definition with auto-update
+# Location: ~/.config/containers/systemd/redis.container
+# or: /etc/containers/systemd/redis.container (system-wide)
+
+[Unit]
+Description=Redis/Valkey for RAGFlow
+Documentation=https://github.com/valkey-io/valkey
+After=network.target
+Wants=network-online.target
+
+[Container]
+Image=docker.io/valkey/valkey:8
+ContainerName=ragflow-redis
+
+# Network
+Network=ragflow.network
+HostName=redis
+
+# Ports
+PublishPort=6379:6379
+
+# Volumes
+Volume=redis_data.volume:/data
+
+# Command with password and memory limits
+Command=redis-server
+Exec=--requirepass
+Exec=infini_rag_flow
+Exec=--maxmemory
+Exec=128mb
+Exec=--maxmemory-policy
+Exec=allkeys-lru
+
+# Health Check
+HealthCmd=redis-cli -a infini_rag_flow ping
+HealthInterval=10s
+HealthTimeout=10s
+HealthRetries=120
+HealthStartPeriod=10s
+
+# Auto-Update Configuration
+AutoUpdate=registry
+PullPolicy=always
+
+# Restart Policy
+Restart=unless-stopped
+
+[Service]
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

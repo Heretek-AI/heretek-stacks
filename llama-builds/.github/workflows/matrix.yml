@@ -1,0 +1,276 @@
+name: Matrix Build
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.set-matrix.outputs.matrix }}
+      target_count: ${{ steps.set-matrix.outputs.target_count }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install jsonschema pyyaml
+
+      - name: Discover build targets
+        id: set-matrix
+        run: |
+          python scripts/generate_matrix.py
+          MATRIX=$(cat matrix.json)
+          TARGET_COUNT=$(echo "$MATRIX" | python -c "import sys,json; print(len(json.load(sys.stdin)['include']))")
+          echo "matrix=$MATRIX" >> "$GITHUB_OUTPUT"
+          echo "target_count=$TARGET_COUNT" >> "$GITHUB_OUTPUT"
+          echo "Found $TARGET_COUNT target(s)"
+
+  build:
+    needs: discover
+    if: fromJson(needs.discover.outputs.matrix).include[0]
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJson(needs.discover.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Validate inputs
+        shell: bash
+        env:
+          REPO: ${{ matrix.repo }}
+          REF: ${{ matrix.ref }}
+          BACKEND: ${{ matrix.backend }}
+        run: |
+          # Validate backend is one of the allowed values
+          case "$BACKEND" in
+            cpu|cuda|rocm|vulkan) ;;
+            *)
+              echo "::error::Invalid backend: $BACKEND (expected cpu, cuda, rocm, or vulkan)"
+              exit 1
+              ;;
+          esac
+
+          # Validate repo format (owner/repo)
+          if [[ ! "$REPO" =~ ^[a-zA-Z0-9._-]+/[a-zA-Z0-9._-]+$ ]]; then
+            echo "::error::Invalid repo format: $REPO (expected owner/repo)"
+            exit 1
+          fi
+
+          # Validate ref is at least 7 chars
+          if [[ "${#REF}" -lt 7 ]]; then
+            echo "::error::Ref must be at least 7 characters: $REF"
+            exit 1
+          fi
+
+      - name: Checkout target repo
+        uses: actions/checkout@v7
+        with:
+          repository: ${{ matrix.repo }}
+          ref: ${{ matrix.ref }}
+          path: _build/target
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Resolve full SHA
+        id: resolve
+        shell: bash
+        run: |
+          cd _build/target
+          FULL_SHA=$(git rev-parse HEAD)
+          echo "resolved_sha=$FULL_SHA" >> "$GITHUB_OUTPUT"
+          echo "Resolved SHA: ${FULL_SHA:0:12}"
+
+      - name: Install dependencies
+        shell: bash
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq cmake ninja-build
+
+          case "${{ matrix.backend }}" in
+            cuda)
+              echo "::group::Installing CUDA toolkit"
+              wget -q https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2204/x86_64/cuda-keyring_1.1-1_all.deb
+              sudo dpkg -i cuda-keyring_1.1-1_all.deb
+              sudo apt-get update -qq
+              sudo apt-get install -y -qq cuda-toolkit
+              echo "::endgroup::"
+              ;;
+            rocm)
+              echo "::group::Installing ROCm"
+              echo "ROCm installation — to be implemented in Phase 3"
+              echo "::endgroup::"
+              ;;
+            vulkan)
+              echo "::group::Installing Vulkan SDK"
+              sudo apt-get install -y -qq libvulkan-dev vulkan-validationlayers
+              echo "::endgroup::"
+              ;;
+            cpu)
+              echo "No extra dependencies needed for CPU backend"
+              ;;
+          esac
+
+      - name: CMake configure
+        shell: bash
+        run: |
+          cd _build/target
+          mkdir -p build && cd build
+
+          CMAKE_ARGS="-DCMAKE_BUILD_TYPE=Release"
+          CMAKE_ARGS="$CMAKE_ARGS -DCMAKE_INSTALL_PREFIX=${{ github.workspace }}/_build/install"
+
+          case "${{ matrix.backend }}" in
+            cuda)
+              CMAKE_ARGS="$CMAKE_ARGS -DGGML_CUDA=ON"
+              ;;
+            rocm)
+              CMAKE_ARGS="$CMAKE_ARGS -DGGML_HIP=ON"
+              ;;
+            vulkan)
+              CMAKE_ARGS="$CMAKE_ARGS -DGGML_VULKAN=ON"
+              ;;
+          esac
+
+          # Apply target-specific CMake flags (e.g. -DCMAKE_CUDA_ARCHITECTURES=89)
+          if [[ -n "${{ matrix.extra_cmake_flags }}" ]]; then
+            CMAKE_ARGS="$CMAKE_ARGS ${{ matrix.extra_cmake_flags }}"
+          fi
+
+          echo "CMake args: $CMAKE_ARGS"
+          cmake .. "$CMAKE_ARGS"
+
+      - name: Build
+        shell: bash
+        run: |
+          cd _build/target/build
+          cmake --build . --config Release -j"$(nproc)"
+
+      - name: Collect artifacts
+        id: collect
+        shell: bash
+        run: |
+          INSTALL_DIR="${{ github.workspace }}/_build/install"
+          mkdir -p "$INSTALL_DIR"
+
+          cd _build/target/build/bin
+
+          BINARIES=()
+          for bin in llama-server llama-cli llama-bench llama-quantize llama-perplexity llama-benchmark; do
+            if [[ -f "$bin" ]]; then
+              BINARIES+=("$bin")
+            fi
+          done
+
+          if [[ ${#BINARIES[@]} -eq 0 ]]; then
+            echo "::error::No binaries found after build"
+            exit 1
+          fi
+
+          echo "Found binaries: ${BINARIES[*]}"
+          cp "${BINARIES[@]}" "$INSTALL_DIR/"
+
+          echo "install_dir=$INSTALL_DIR" >> "$GITHUB_OUTPUT"
+
+      - name: Set RPATH
+        if: runner.os == 'Linux'
+        shell: bash
+        run: |
+          INSTALL_DIR="${{ steps.collect.outputs.install_dir }}"
+          cd "$INSTALL_DIR"
+
+          for bin in llama-*; do
+            if [[ -f "$bin" && -x "$bin" ]]; then
+              # shellcheck disable=SC2016
+              patchelf --set-rpath '$ORIGIN' "$bin" 2>/dev/null || true
+            fi
+          done
+
+      - name: Archive artifacts
+        id: archive
+        shell: bash
+        run: |
+          INSTALL_DIR="${{ steps.collect.outputs.install_dir }}"
+          FULL_SHA="${{ steps.resolve.outputs.resolved_sha }}"
+          REF_PREFIX="${FULL_SHA:0:7}"
+
+          OS_NAME="ubuntu"
+          case "${{ runner.os }}" in
+            Linux) OS_NAME="ubuntu" ;;
+            Windows) OS_NAME="windows" ;;
+            macOS) OS_NAME="macos" ;;
+          esac
+
+          ARCHIVE_NAME="llama-${REF_PREFIX}-1-${OS_NAME}-${{ matrix.backend }}-${{ matrix.arch }}"
+          if [[ -n "${{ matrix.gpu_target }}" ]]; then
+            ARCHIVE_NAME="${ARCHIVE_NAME}-${{ matrix.gpu_target }}"
+          fi
+          ARCHIVE_NAME="${ARCHIVE_NAME}.tar.gz"
+
+          cd "$INSTALL_DIR"
+          tar czf "${{ github.workspace }}/${ARCHIVE_NAME}" ./*
+
+          {
+            echo "archive_name=$ARCHIVE_NAME"
+            echo "archive_path=${{ github.workspace }}/${ARCHIVE_NAME}"
+            echo "artifact_path=${{ github.workspace }}/${ARCHIVE_NAME}"
+          } >> "$GITHUB_OUTPUT"
+
+      - name: Generate version tag
+        id: version
+        shell: bash
+        run: |
+          FULL_SHA="${{ steps.resolve.outputs.resolved_sha }}"
+          REF_PREFIX="${FULL_SHA:0:7}"
+          VERSION_TAG="${REF_PREFIX}-1"
+          echo "version_tag=$VERSION_TAG" >> "$GITHUB_OUTPUT"
+          echo "Version tag: $VERSION_TAG"
+
+      - name: Emit manifest entry
+        id: manifest
+        shell: bash
+        run: |
+          FULL_SHA="${{ steps.resolve.outputs.resolved_sha }}"
+          VERSION_TAG="${{ steps.version.outputs.version_tag }}"
+          ARCHIVE_NAME="${{ steps.archive.outputs.archive_name }}"
+
+          OS_NAME="ubuntu"
+          case "${{ runner.os }}" in
+            Linux) OS_NAME="ubuntu" ;;
+            Windows) OS_NAME="windows" ;;
+            macOS) OS_NAME="macos" ;;
+          esac
+
+          MANIFEST_ENTRY=$(jq -n \
+            --arg name "${{ matrix.repo }} (${{ matrix.backend }})" \
+            --arg repo "${{ matrix.repo }}" \
+            --arg ref "$FULL_SHA" \
+            --arg backend "${{ matrix.backend }}" \
+            --arg arch "${{ matrix.arch }}" \
+            --arg gpu_target "${{ matrix.gpu_target }}" \
+            --arg version "$VERSION_TAG" \
+            --arg os "$OS_NAME" \
+            --arg artifact "$ARCHIVE_NAME" \
+            '{name:$name,repo:$repo,ref:$ref,backend:$backend,arch:$arch,gpu_target:($gpu_target | if . == "" then null else . end),capabilities:["chat"],version:$version,build:{runner:"ubuntu-latest",script:"",os:$os,artifact:$artifact}}')
+
+          {
+            echo "manifest_entry<<MANIFEST_EOF"
+            echo "$MANIFEST_ENTRY"
+            echo "MANIFEST_EOF"
+          } >> "$GITHUB_OUTPUT"
+
+      - name: Cleanup
+        if: always()
+        shell: bash
+        run: |
+          rm -rf _build

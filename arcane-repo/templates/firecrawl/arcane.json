@@ -1,0 +1,12 @@
+{
+  "id": "firecrawl",
+  "name": "Firecrawl",
+  "description": "AI-powered web scraping with JavaScript rendering",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "tools",
+    "ai",
+    "web"
+  ]
+}

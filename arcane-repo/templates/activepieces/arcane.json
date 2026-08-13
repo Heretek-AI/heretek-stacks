@@ -1,0 +1,11 @@
+{
+  "id": "activepieces",
+  "name": "Activepieces",
+  "description": "Open-source workflow automation platform with 400+ app integrations, visual drag-and-drop editor, and AI agent capabilities",
+  "version": "1.0.0",
+  "author": "Arcane",
+  "tags": [
+    "self-hosted",
+    "portainer"
+  ]
+}
